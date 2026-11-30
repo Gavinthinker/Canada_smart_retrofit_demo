@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0 — 2026-11-30
+
+- Building analysis: calibration of a house's model ensemble with annual energy bills, run in the browser;
+  calibrated monthly profile and calibrated retrofit baseline.
+- Narrow screens: no sideways scrolling on the house page.
+
 ## 1.0.0 — 2026-11-30
 
 First public demonstration (stage 1).

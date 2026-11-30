@@ -17,6 +17,7 @@ export const representatives = () => load('data/atlas/representatives.json');
 export const provinces = () => load('data/atlas/provinces.geojson');
 export const houses = () => load('data/montreal/houses.geojson');
 export const details = () => load('data/montreal/details.json');
+export const ensembles = () => load('data/montreal/ensembles.json');
 export const donorText = (region) => load(`data/atlas/donors/${region}.csv`, 'text');
 
 export function parseCSV(text) {

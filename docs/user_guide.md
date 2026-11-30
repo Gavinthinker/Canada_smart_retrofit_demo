@@ -22,6 +22,12 @@
 - Search a study house by street name or number.
 - The page shows the median prediction and its P10–P90 range, monthly profile, energy by fuel, inferred envelope
   and heating-system probabilities.
+- **Calibrate with your annual bills**: enter one calendar year of electricity (and any other fuel, in kWh-equivalent),
+  or press **Fill example bills**, then **Calibrate**. The models that match the bills gain weight; the page shows
+  before/after predictions, the bias against each bill and the calibrated monthly profile. Bills stay in the browser.
+  In this demonstration the precomputed typical-year models are reweighted; the full platform first re-simulates them
+  with the confirmed heating system and the bill year's weather.
 - **Retrofit screening** applies fixed savings assumptions to the predicted energy use. Adjust costs, energy price,
-  carbon intensity, discount rate and period to compare packages.
+  carbon intensity, discount rate and period to compare packages. After calibration, choose the calibrated or initial
+  prediction as the starting point.
 

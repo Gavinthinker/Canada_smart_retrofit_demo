@@ -40,7 +40,7 @@ main { flex: 1; width: 100%; max-width: 1480px; margin: 0 auto; padding: 1.4rem 
 .metric .value { font-size: 1.6rem; font-weight: 700; margin-top: .15rem; }
 .metric .sub { color: var(--muted); font-size: .8rem; }
 .grid-2 { display: grid; grid-template-columns: minmax(0, 2.1fr) minmax(280px, 1fr); gap: 1.1rem; align-items: start; }
-.grid-halves { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.1rem; }
+.grid-halves { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 1.1rem; }
 .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.1rem; margin-bottom: 1.1rem; }
 .card.accent { border-top: 3px solid var(--accent); }
 .row { display: flex; gap: .7rem; align-items: center; flex-wrap: wrap; }
@@ -59,6 +59,8 @@ input[type=range] { accent-color: var(--accent); }
 .maplibregl-popup-content { font-family: inherit; font-size: .85rem; color: var(--ink); white-space: pre-line; }
 
 /* Tables */
+[hidden] { display: none !important; }
+.scroll-x { overflow-x: auto; }
 .table-wrap { overflow: auto; max-height: 460px; border: 1px solid var(--border); border-radius: 10px; }
 table { border-collapse: collapse; width: 100%; font-size: .87rem; }
 th, td { padding: .45rem .6rem; text-align: left; border-bottom: 1px solid #eef2f6; white-space: nowrap; }
@@ -92,7 +94,7 @@ dialog .close { position: absolute; right: .9rem; top: .6rem; border: 0; backgro
 .loading { color: var(--muted); padding: 2rem; text-align: center; }
 
 @media (max-width: 900px) {
-  .grid-2 { grid-template-columns: 1fr; }
+  .grid-2 { grid-template-columns: minmax(0, 1fr); }
   .map, .map.tall { height: 420px; }
   main { padding: 1rem; }
 }
