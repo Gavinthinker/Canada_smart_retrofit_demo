@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this platform, its archetypes or results, please cite the associated publication below."
+title: "Canadian Residential UBEM Platform (demonstration)"
+type: software
+authors:
+  - family-names: "Zhou"
+    given-names: "Wei"
+    affiliation: "Building, Civil and Environmental Engineering, Concordia University"
+version: "1.0.0"
+keywords:
+  - urban building energy modelling
+  - housing archetypes
+  - Canada
+  - EnerGuide
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Zhou"
+      given-names: "Wei"
+    - family-names: "Shirzadi"
+      given-names: "Navid"
+    - family-names: "Zhan"
+      given-names: "Dongxue"
+    - family-names: "Qin"
+      given-names: "Shaoxiang"
+    - family-names: "Liu"
+      given-names: "Peng"
+    - family-names: "Moore"
+      given-names: "Travis"
+    - family-names: "Wang"
+      given-names: "Liangzhu Leon"
+    - family-names: "Athienitis"
+      given-names: "Andreas"
+  title: "Progressive filtering and cluster-localized calibration for customized UBEM"
+  journal: "Energy and Buildings"
+  volume: 372
+  start: 118250
+  year: 2026
+  issn: "0378-7788"
+  doi: "10.1016/j.enbuild.2026.118250"
+  url: "https://www.sciencedirect.com/science/article/pii/S0378778826013101"

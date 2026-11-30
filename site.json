@@ -1,0 +1,12 @@
+{
+  "title": "Canadian Residential UBEM",
+  "tagline": "Canadian single-detached housing archetypes and urban building energy modelling",
+  "developer": "Wei Zhou",
+  "affiliation": "Building, Civil and Environmental Engineering, Concordia University",
+  "contact": "wei.zhou@mail.concordia.ca",
+  "publications": [
+    {"citation": "Wei Zhou, Navid Shirzadi, Dongxue Zhan, Shaoxiang Qin, Peng Liu, Travis Moore, Liangzhu Leon Wang, Andreas Athienitis (2026). Progressive filtering and cluster-localized calibration for customized UBEM. Energy and Buildings, 372, 118250.",
+     "doi": "10.1016/j.enbuild.2026.118250"}
+  ],
+  "full_platform_note": "The computational framework (archetype generation, physical simulation and calibration) is maintained separately. Access may be provided to authorized collaborators on request."
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canadian Residential UBEM</title>
+  <meta name="description" content="Canadian single-detached housing archetypes, building maps and precomputed energy results.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="assets/css/app.css">
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/atlas">
+      <img src="assets/favicon.svg" alt="" width="28" height="28">
+      <span><strong id="site-title">Canadian Residential UBEM</strong><small>Demonstration · precomputed results</small></span>
+    </a>
+    <nav>
+      <a href="#/atlas" data-view="atlas">Canadian Archetypes</a>
+      <a href="#/montreal" data-view="montreal">Montréal Study</a>
+      <a href="#/house" data-view="house">Building Analysis</a>
+    </nav>
+    <button id="about-button" class="ghost" type="button">About</button>
+  </header>
+  <main id="view" aria-live="polite"></main>
+  <footer class="footer" id="footer"></footer>
+
+  <dialog id="about">
+    <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+    <div id="about-body"></div>
+  </dialog>
+
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

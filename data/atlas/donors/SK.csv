@@ -1,0 +1,1027 @@
+EVALUATIONSID,CLIENTCITY,YEARBUILT,HEATEDFLOORAREA,STOREYS,Wall_RSI,Roof_RSI,Foundation_RSI,AIR50P,FURNACETYPE,FURNACEFUEL,performance_band,Cluster
+5083151,Saskatoon,1967.000,178.500,One storey,1.950,4.830,1.690,3.521,Induced draft fan furnace,Natural Gas,medium,7
+5083179,MARTENSVILLE,1978.000,189.500,One storey,2.070,2.490,1.550,1.894,Induced draft fan furnace,Natural Gas,medium,7
+5083413,Rosthern,1967.000,305.400,One storey,3.290,6.570,2.200,2.166,Induced draft fan furnace,Natural Gas,good,2
+5083747,Dalmeny,2002.000,182.500,Two storeys,3.160,4.110,0.060,4.732,Condensing furnace,Natural Gas,poor,9
+5083751,RM of Great Bend,1976.000,237.300,One storey,2.210,3.630,1.010,1.943,Condensing furnace,Propane,medium,1
+5083809,Turtleford,1955.000,235.300,Two storeys,1.620,4.650,0.770,5.526,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,medium,4
+5083811,Saskatoon,1958.000,187.600,One storey,1.530,1.600,0.320,3.953,Condensing furnace,Natural Gas,poor,6
+5084226,Bethune,2015.000,456.900,Two storeys,2.270,4.830,2.060,3.491,Condensing boiler,Natural Gas,medium,10
+5084334,Saskatoon,1955.000,157.600,Two storeys,1.870,6.630,2.200,3.465,Condensing furnace,Natural Gas,good,5
+5084339,RM of Bayne,1965.000,188.100,One storey,1.800,0.100,1.070,3.378,Induced draft fan furnace,Natural Gas,poor,6
+5084395,Kronau,2010.000,258.800,One storey,3.100,3.610,2.040,1.869,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,medium,1
+5084709,Saskatoon,2018.000,170.800,Two storeys,3.190,5.210,0.280,1.048,Condensing furnace,Natural Gas,good,11
+5084710,Saskatoon,2016.000,298.800,Two storeys,3.050,1.820,0.150,1.606,Condensing furnace,Natural Gas,poor,9
+5084712,Saskatoon,1976.000,120.800,One storey,2.190,4.000,1.820,4.660,Condensing furnace,Natural Gas,medium,7
+5084777,Caron,1910.000,441.300,One and a half,1.470,2.100,0.380,3.134,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,medium,4
+5084909,Saskatoon,2016.000,220.500,Two storeys,7.250,8.790,2.070,1.269,Condensing furnace,Natural Gas,good,11
+5085388,Saskatoon,1961.000,223.100,Two storeys,3.230,6.420,4.410,3.480,Induced draft fan furnace,Natural Gas,good,5
+5085391,Saskatoon,1972.000,146.900,One storey,2.130,4.310,1.360,2.589,Condensing furnace,Natural Gas,good,8
+5085416,Saskatoon,1990.000,210.900,One storey,2.920,7.210,2.410,2.318,Furnace with continuous pilot,Natural Gas,good,2
+5085666,Viscount,2009.000,243.900,One storey,2.950,9.470,4.360,1.679,Condensing furnace,Natural Gas,good,2
+5085826,Saskatoon,1953.000,195.700,One storey,2.220,4.660,3.220,3.557,Furnace with continuous pilot,Natural Gas,good,8
+5085853,RM of Tisdale,1984.000,431.800,Two storeys,2.490,5.060,1.620,1.805,Furnace with continuous pilot,Natural Gas,good,11
+5085888,Saskatoon,1997.000,174.400,One storey,2.870,8.620,1.910,3.257,Condensing furnace,Natural Gas,good,2
+5086030,Saskatoon,1994.000,167.900,One storey,2.780,10.230,4.460,2.782,Induced draft fan furnace,Natural Gas,good,8
+5086479,Harris,1927.000,176.500,One storey,1.570,2.940,0.190,7.743,Furnace with continuous pilot,Natural Gas,poor,6
+5088089,Saskatoon,1960.000,172.300,One storey,2.090,6.630,2.320,3.822,Condensing furnace,Natural Gas,good,8
+5088093,"Vanscoy, SK",1981.000,197.700,One storey,2.880,4.270,8.660,6.016,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,medium,7
+5088671,Yorkton,1975.000,266.000,One storey,2.040,8.010,1.250,5.215,Condensing furnace,Natural Gas,poor,0
+5088708,Saskatoon,1996.000,153.400,One storey,3.020,4.330,1.580,2.033,Condensing furnace,Natural Gas,good,8
+5088792,Regina,1980.000,265.400,Two storeys,3.050,3.370,1.910,2.171,Condensing furnace,Natural Gas,medium,10
+5088793,Regina,1995.000,248.000,Two storeys,2.940,5.500,0.760,3.186,Condensing furnace,Natural Gas,medium,10
+5088794,Regina,1984.000,207.600,Two storeys,2.900,5.560,0.630,1.377,Condensing furnace,Natural Gas,good,11
+5088801,Regina,1964.000,173.900,One storey,2.240,6.250,1.910,3.427,Condensing furnace,Natural Gas,good,8
+5088983,Saskatoon,1972.000,237.000,One storey,2.300,1.600,1.830,2.567,Condensing furnace,Natural Gas,poor,0
+5089038,RM of Corman Park,1984.000,274.000,One storey,5.040,2.440,0.900,1.712,Electric furnace,Electricity,poor,0
+5089040,Saskatoon,1988.000,263.200,Two storeys,3.000,0.450,1.030,1.938,Condensing furnace,Natural Gas,poor,9
+5089047,Domremy,1959.000,199.400,One storey,1.800,9.320,2.180,3.466,Condensing furnace,Natural Gas,good,8
+5089052,Regina,1946.000,205.400,Two storeys,2.220,7.550,0.470,6.828,Induced draft fan furnace,Natural Gas,medium,4
+5089056,Hafford,1960.000,175.300,One storey,1.680,7.040,1.960,3.271,Induced draft fan furnace,Natural Gas,good,8
+5089057,Saskatoon,1991.000,124.100,Two storeys,2.980,4.550,2.100,3.210,Condensing furnace,Natural Gas,medium,10
+5089060,Saskatoon,1949.000,396.400,Two storeys,2.660,2.160,0.440,4.393,Condensing furnace,Natural Gas,poor,9
+5089106,RM of Corman Park,2000.000,398.400,Two storeys,2.970,7.650,1.180,1.773,Heater w/ Induced draft fan,Natural Gas,good,11
+5089766,Milton,1984.000,153.000,One storey,3.140,5.530,2.530,1.777,Electric furnace,Electricity,good,8
+5090116,Warman,2006.000,195.100,One storey,2.820,2.600,0.390,2.698,Induced draft fan furnace,Natural Gas,poor,0
+5090144,SASKATOON,1988.000,190.400,One storey,2.920,2.980,3.820,2.720,Condensing furnace,Natural Gas,good,8
+5090432,SASKATOON,2006.000,224.800,One storey,3.360,7.880,2.790,1.544,Condensing furnace,Natural Gas,good,2
+5091006,Balgonie,2022.000,350.400,One storey,3.340,7.700,2.050,0.866,Condensing heater,Natural Gas,good,2
+5091013,Saskatoon,1959.000,160.000,One storey,1.800,5.860,2.020,3.204,Condensing furnace,Natural Gas,good,8
+5091140,Outlook,1950.000,139.300,One storey,1.170,3.360,1.590,6.016,Condensing furnace,Natural Gas,poor,6
+5091163,Saskatoon,1954.000,182.500,One storey,1.970,2.320,1.840,4.351,Induced draft fan furnace,Natural Gas,poor,6
+5091169,Saskatoon,1987.000,225.200,One storey,3.100,2.450,0.520,1.647,Condensing furnace,Natural Gas,poor,0
+5091198,Kindersley,2009.000,223.000,One storey,2.810,3.340,0.000,0.751,Condensing furnace,Propane,poor,0
+5091411,Prud'Homme,1973.000,326.400,One storey,3.060,4.120,0.400,2.311,Condensing furnace,Natural Gas,poor,0
+5092001,RM of Bjorkdale,1948.000,203.000,One and a half,2.700,3.080,2.230,5.761,Condensing furnace,Propane,good,5
+5092008,Kelvington,1975.000,238.500,One storey,2.230,5.300,2.270,6.657,Induced draft fan furnace,Natural Gas,medium,7
+5092031,Saskatoon,1912.000,221.700,Three storeys,1.580,0.940,0.330,5.432,Condensing furnace,Natural Gas,poor,3
+5092047,Saskatoon,1976.000,161.800,One storey,2.220,6.140,0.880,3.476,Induced draft fan furnace,Natural Gas,medium,7
+5092060,Battleford,1979.000,184.900,One storey,2.190,4.850,2.030,2.793,Condensing furnace,Natural Gas,good,8
+5092066,Saskatoon,1912.000,196.000,Two storeys,2.600,3.670,1.140,6.798,Condensing furnace,Natural Gas,medium,4
+5092149,Regina,1978.000,195.100,One storey,2.020,3.600,2.770,2.432,Condensing furnace,Natural Gas,good,8
+5092150,Regina,1989.000,199.100,One storey,2.950,3.580,1.830,2.152,Condensing furnace,Natural Gas,medium,1
+5092152,Regina,1953.000,136.000,One storey,2.180,3.450,0.000,2.481,Condensing furnace,Natural Gas,poor,6
+5092172,Regina,1984.000,165.700,One storey,2.990,4.800,1.050,2.809,Induced draft fan furnace,Natural Gas,good,8
+5092174,Moose Jaw,1940.000,144.200,One storey,2.730,4.300,2.110,2.614,Condensing furnace,Natural Gas,good,8
+5092208,Indian Head,1978.000,222.500,One storey,1.810,5.430,0.250,2.647,Condensing furnace,Natural Gas,medium,7
+5092209,Fort Qu'Appelle,1999.000,180.000,One storey,3.000,5.410,1.970,4.054,Induced draft fan furnace,Natural Gas,good,8
+5092224,Regina,1956.000,197.600,One storey,3.040,3.690,0.530,5.408,Condensing furnace,Natural Gas,poor,6
+5092471,REGINA,1983.000,227.000,One storey,1.980,3.320,2.300,1.649,Condensing furnace,Natural Gas,medium,1
+5093254,SASKATOON,1961.000,182.000,One storey,1.980,7.090,2.800,2.375,Condensing furnace,Natural Gas,good,8
+5093677,Regina,1962.000,176.200,One storey,1.770,2.310,0.520,4.474,Condensing furnace,Natural Gas,poor,6
+5094230,Blaine Lake,1932.000,156.400,One storey,1.500,4.920,1.910,5.197,Condensing furnace,Natural Gas,medium,7
+5094231,Osler,1920.000,150.400,Two storeys,2.520,5.060,1.320,9.586,Furnace with continuous pilot,Natural Gas,medium,4
+5094236,Saskatoon,1977.000,192.100,One storey,2.190,2.620,2.830,2.484,Induced draft fan furnace,Natural Gas,medium,7
+5094828,SASKATOON,1973.000,141.500,One storey,2.210,3.970,0.270,3.022,Condensing furnace,Natural Gas,medium,7
+5095218,Wilkie,1928.000,133.400,One storey,1.380,9.070,1.950,10.500,Induced draft fan furnace,Natural Gas,poor,6
+5095299,Regina,1912.000,139.200,One storey,2.000,4.350,0.000,7.790,Condensing furnace,Natural Gas,poor,6
+5095532,CORMAN PARK,1996.000,317.400,Two storeys,2.930,2.910,2.030,1.742,Condensing furnace,Natural Gas,medium,10
+5096321,Rosthern,2019.000,306.300,One storey,2.910,7.640,0.370,0.698,Condensing furnace,Natural Gas,good,2
+5096322,Saskatoon,1969.000,176.200,One storey,2.080,11.730,2.140,4.324,Induced draft fan furnace,Natural Gas,good,8
+5096325,Saskatoon,1926.000,285.500,One and a half,2.390,10.810,1.760,5.208,Condensing furnace,Natural Gas,good,5
+5096949,Saskatoon,1979.000,227.200,One storey,2.820,6.570,1.640,3.158,Induced draft fan furnace,Natural Gas,medium,1
+5096951,RM of Corman Park,1927.000,282.600,Two storeys,2.240,8.180,0.960,5.559,Induced draft fan boiler,Natural Gas,good,5
+5097052,SASKATOON,1987.000,234.200,Two storeys,2.970,1.400,1.850,2.046,Condensing furnace,Natural Gas,poor,9
+5098101,Saskatoon,1996.000,354.800,Two storeys,3.000,7.580,0.000,1.230,Condensing furnace,Natural Gas,medium,10
+5098145,Saskatoon,1965.000,201.300,One storey,2.670,4.940,1.380,3.270,Condensing furnace,Natural Gas,good,8
+5098611,Pilot Butte,2006.000,295.600,One storey,3.190,5.050,2.760,1.284,Condensing furnace,Natural Gas,good,2
+5099196,Regina,1800.000,197.600,One and a half,1.760,2.340,2.210,5.399,Condensing furnace,Natural Gas,medium,4
+5099197,Regina,1928.000,149.100,One storey,1.870,3.090,1.820,5.891,Furnace with continuous pilot,Natural Gas,poor,6
+5099220,Saskatoon,1969.000,175.400,One storey,1.970,5.350,2.280,4.288,Condensing furnace,Natural Gas,medium,7
+5099303,Saskatoon,2011.000,250.100,Two storeys,4.060,7.720,1.960,1.147,Condensing furnace,Natural Gas,good,11
+5099304,Dundurn,1950.000,120.300,One storey,3.250,3.440,0.540,4.157,Condensing furnace,Natural Gas,medium,7
+5099305,Saskatoon,1986.000,216.200,One storey,2.930,2.100,0.600,1.885,Induced draft fan furnace,Natural Gas,poor,0
+5099307,Riverside Estates,1975.000,261.000,One storey,2.230,6.460,0.000,3.624,Condensing furnace,Natural Gas,poor,0
+5099316,Saskatoon,1957.000,177.500,One storey,1.790,8.070,1.570,6.104,Induced draft fan furnace,Natural Gas,medium,7
+5099317,Saskatoon,1927.000,132.300,One storey,1.800,8.020,0.080,4.880,Induced draft fan furnace,Natural Gas,poor,6
+5099319,Regina,2019.000,296.000,One storey,3.010,3.640,0.450,0.901,Condensing furnace,Natural Gas,medium,1
+5099321,Regina,1968.000,159.400,One storey,1.800,8.540,2.420,3.270,Condensing furnace,Natural Gas,good,8
+5099482,Regina,1912.000,81.900,One storey,3.100,2.090,0.570,17.212,Condensing furnace,Natural Gas,poor,6
+5099483,Emerald Park,1990.000,275.800,Two storeys,2.910,3.730,1.830,2.121,Condensing furnace,Natural Gas,medium,10
+5099484,Regina,1998.000,194.500,One storey,2.910,3.870,2.100,2.576,Condensing furnace,Natural Gas,medium,1
+5099487,Regina,1990.000,235.400,Two storeys,2.830,0.300,1.000,3.618,Induced draft fan furnace,Natural Gas,poor,9
+5099554,Regina,1980.000,148.000,One storey,3.190,3.700,0.000,4.600,Induced draft fan furnace,Natural Gas,poor,6
+5099555,REGINA,2006.000,185.000,Two storeys,2.880,5.040,3.530,1.195,Induced draft fan furnace,Natural Gas,good,11
+5099951,REGINA,2012.000,330.300,Two storeys,2.900,6.530,1.870,2.713,Condensing furnace,Natural Gas,good,11
+5100451,CORMAN PARK,1930.000,283.400,Two storeys,3.410,6.820,2.040,4.852,Induced draft fan furnace,Natural Gas,good,5
+5100652,Saskatoon,1986.000,141.500,One storey,3.090,1.470,2.810,4.772,Condensing furnace,Natural Gas,poor,6
+5100654,Saskatoon,1967.000,238.400,One storey,2.320,2.100,0.070,6.147,Condensing furnace,Natural Gas,poor,6
+5100783,Ponteix,1944.000,249.600,One and a half,2.160,4.990,0.000,5.178,Condensing furnace,Propane,medium,4
+5100789,Cadillac,1920.000,324.900,Two and a half,1.800,6.500,0.440,6.818,Furnace,Oil,medium,4
+5100808,Prince Albert,1940.000,203.100,One storey,2.180,5.080,1.010,6.429,Furnace with continuous pilot,Natural Gas,poor,6
+5100840,Regina,2005.000,257.600,One storey,3.030,3.520,1.260,1.534,Condensing furnace,Natural Gas,medium,1
+5101003,REGINA,1959.000,309.000,Two storeys,2.190,5.020,0.400,7.402,Condensing furnace,Natural Gas,poor,9
+5102613,REGINA,1960.000,172.800,One storey,1.950,8.990,0.690,7.785,Induced draft fan furnace,Natural Gas,poor,6
+5103280,Saskatoon,1948.000,77.100,One storey,2.580,8.090,3.240,18.254,Furnace with continuous pilot,Natural Gas,poor,6
+5103859,Saskatoon,1986.000,211.600,One storey,2.880,6.730,2.980,2.468,Induced draft fan furnace,Natural Gas,good,2
+5103914,Saskatoon,2017.000,238.500,Two storeys,3.100,5.920,0.770,1.067,Condensing furnace,Natural Gas,good,11
+5104709,Estevan,1965.000,195.800,One storey,1.870,5.230,3.080,2.965,Condensing furnace,Natural Gas,good,8
+5104712,Estevan,1984.000,241.000,Two storeys,2.990,1.820,2.110,3.028,Condensing furnace,Natural Gas,poor,9
+5104723,White City,2007.000,259.600,Two storeys,3.090,3.500,1.560,4.096,Condensing furnace,Natural Gas,poor,9
+5104791,Saskatoon,1956.000,160.700,One storey,1.840,8.410,3.830,4.434,Condensing furnace,Natural Gas,good,8
+5104807,Togo,2020.000,284.600,One storey,4.220,1.720,0.490,1.833,Electric boiler,Electricity,poor,0
+5104814,Elrose,1970.000,272.300,One storey,2.090,3.750,0.660,5.002,"Boiler  with spark ignit.,vent dmpr",Natural Gas,poor,0
+5104815,RM of Rosetown,1980.000,254.300,One storey,3.580,8.300,2.810,4.500,Mid-efficiency furnace (no dil. air),Oil,medium,1
+5104826,Regina,1985.000,245.500,Two storeys,2.920,4.310,0.450,2.890,Condensing furnace,Natural Gas,medium,10
+5104827,Saskatoon,1956.000,161.000,One storey,1.800,9.170,1.180,3.928,Condensing furnace,Natural Gas,good,8
+5104832,Regina,1964.000,199.400,One storey,1.800,1.800,0.280,3.140,Furnace with continuous pilot,Natural Gas,poor,6
+5104839,Saskatoon,1983.000,191.700,One storey,2.960,8.110,3.970,3.123,Condensing furnace,Natural Gas,good,8
+5104844,RM of Dundurn,2016.000,304.100,One storey,3.420,2.970,3.110,1.140,Condensing furnace,Natural Gas,good,2
+5104845,Prince Albert,1966.000,188.300,One storey,1.800,3.850,0.740,3.185,Condensing furnace,Natural Gas,medium,7
+5104848,Prince Albert,1958.000,240.300,One storey,3.070,4.960,1.850,7.200,Induced draft fan boiler,Natural Gas,medium,7
+5104849,Big River,1950.000,218.300,Two storeys,2.290,1.970,2.380,5.478,Condensing furnace,Natural Gas,medium,4
+5104853,Prince Albert,1912.000,226.900,Two storeys,1.970,1.450,1.980,8.647,Induced draft fan boiler,Natural Gas,poor,3
+5104872,Saskatoon,1912.000,203.900,Two storeys,1.810,4.880,0.550,11.014,Furnace with spark ignition,Natural Gas,poor,3
+5104902,Regina,1991.000,394.700,Two storeys,3.010,4.880,2.040,2.298,Condensing furnace,Natural Gas,good,11
+5104910,Caron,1985.000,201.000,One storey,2.720,2.100,0.090,3.418,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,poor,6
+5106643,Resort Village of Wakaw,1995.000,141.300,One storey,3.070,8.950,1.660,2.485,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,good,8
+5106660,Regina,1994.000,279.500,Two storeys,3.010,5.030,0.450,11.520,Condensing furnace,Natural Gas,poor,9
+5106817,Regina,1986.000,221.500,Two storeys,2.980,3.480,0.090,3.871,Condensing furnace,Natural Gas,poor,9
+5106820,Regina,1913.000,145.000,One and a half,1.830,7.730,1.820,15.111,Condensing furnace,Natural Gas,poor,3
+5106825,Regina,1981.000,240.700,One storey,2.890,5.220,1.040,3.262,Condensing furnace,Natural Gas,medium,1
+5106847,Saskatoon,1948.000,152.500,One storey,1.700,5.860,2.350,4.677,Condensing furnace,Natural Gas,medium,7
+5106850,Saskatoon,1975.000,227.200,One storey,2.220,4.130,1.870,2.253,Condensing furnace,Natural Gas,medium,1
+5107098,Saskatoon,1911.000,152.800,Two storeys,2.030,6.840,4.120,5.057,Condensing furnace,Natural Gas,good,5
+5107390,Corning,1973.000,184.400,One storey,2.180,2.770,1.860,6.992,Condensing furnace,Propane,poor,6
+5107407,Saskatoon,1958.000,193.300,One storey,1.480,2.100,3.660,4.759,Furnace with continuous pilot,Natural Gas,poor,6
+5107433,Saskatoon,1960.000,222.800,One storey,1.930,1.280,0.390,6.124,Condensing furnace,Natural Gas,poor,6
+5107434,Yorkton,1970.000,210.900,One storey,2.230,5.690,0.860,3.909,Condensing furnace,Natural Gas,medium,7
+5107440,Saskatoon,2010.000,194.800,Two storeys,3.210,6.260,0.370,1.185,Condensing furnace,Natural Gas,good,11
+5107442,Saskatoon,1979.000,154.600,One storey,2.260,2.140,0.360,2.685,Furnace with continuous pilot,Natural Gas,poor,6
+5107444,Regina,1979.000,275.100,Two storeys,2.110,5.350,1.070,3.391,Condensing furnace,Natural Gas,poor,9
+5107694,SASKATOON,1978.000,210.500,One storey,2.070,5.730,1.600,3.637,Condensing furnace,Natural Gas,good,8
+5108894,Moose Jaw,1950.000,172.400,One storey,1.550,6.750,0.290,3.503,Furnace with continuous pilot,Natural Gas,medium,7
+5109236,Saskatoon,1996.000,220.500,One storey,2.960,3.740,1.660,1.646,Condensing furnace,Natural Gas,medium,1
+5109323,Clavet,1992.000,221.500,Two storeys,2.930,2.990,0.270,1.940,Furnace with continuous pilot,Natural Gas,medium,10
+5109326,Vanscoy,1992.000,371.400,Two storeys,2.980,5.110,2.180,0.743,Condensing furnace,Propane,good,11
+5109781,SASKATOON,1958.000,289.300,One storey,4.270,5.090,1.780,3.451,Condensing furnace,Natural Gas,medium,1
+5109834,SASKATOON,1960.000,178.400,One storey,3.460,3.470,1.500,4.159,Condensing furnace,Natural Gas,medium,7
+5110580,Battleford,1992.000,286.700,One storey,2.980,5.920,1.070,2.105,Condensing furnace,Natural Gas,good,2
+5110719,Shellbrook,2005.000,259.200,One storey,3.040,4.200,2.040,1.133,Electric furnace,Electricity,good,2
+5110879,Regina,1916.000,203.200,One storey,2.640,6.230,0.130,4.902,Condensing furnace,Natural Gas,good,5
+5110880,Regina,1987.000,245.500,One storey,2.990,4.870,0.370,2.708,Condensing furnace,Natural Gas,poor,0
+5110885,Lumsden,1994.000,285.800,One storey,2.990,4.770,2.220,1.620,Furnace with spark ignition,Natural Gas,good,2
+5110886,Bethune,1952.000,215.600,One and a half,2.010,5.730,0.070,6.678,Mid-efficiency furnace (no dil. air),Oil,poor,6
+5111119,Yorkton,1991.000,384.500,Two storeys,3.030,4.640,0.600,2.245,Condensing furnace,Natural Gas,medium,10
+5111126,Regina,2005.000,243.900,One storey,3.100,4.300,2.070,1.728,Condensing furnace,Natural Gas,good,2
+5111127,Regina,1979.000,284.600,Two storeys,2.500,3.860,2.010,2.888,Induced draft fan furnace,Natural Gas,medium,10
+5111128,Regina,2000.000,237.100,One storey,2.930,6.620,1.950,1.832,Induced draft fan furnace,Natural Gas,good,2
+5111282,Regina,1962.000,350.900,One storey,1.750,7.490,0.000,2.120,Condensing furnace,Natural Gas,poor,0
+5111283,Mossbank,1925.000,287.000,One and a half,0.740,0.330,0.110,7.420,Condensing furnace,Natural Gas,poor,3
+5111284,Wynyard,1918.000,237.200,One storey,3.440,3.570,1.040,8.068,Condensing furnace,Natural Gas,poor,6
+5111287,Saskatoon,1983.000,232.100,One storey,3.610,6.500,2.430,1.761,Condensing furnace,Natural Gas,good,2
+5111288,Saskatoon,1958.000,192.200,One storey,2.080,7.550,2.770,3.799,Condensing furnace,Natural Gas,good,8
+5111292,Martensville,2006.000,222.200,One storey,2.960,5.960,1.920,1.034,Condensing furnace,Natural Gas,good,2
+5111294,Saskatoon,1912.000,189.600,One storey,1.820,2.190,2.180,9.145,Condensing furnace,Natural Gas,poor,6
+5111719,Saskatoon,1970.000,289.300,One storey,2.360,3.830,0.910,4.111,Condensing furnace,Natural Gas,poor,0
+5111846,SASKATOON,1979.000,172.000,One storey,2.120,8.420,0.310,4.288,Induced draft fan furnace,Natural Gas,medium,7
+5112358,SASKATOON,1978.000,143.400,One storey,2.080,3.130,0.260,3.320,Induced draft fan furnace,Natural Gas,poor,6
+5112507,Lumsden,1973.000,250.900,One storey,1.970,5.080,2.070,2.950,Boiler  with continuous pilot,Natural Gas,medium,1
+5112744,LANGHAM,2015.000,268.100,Two storeys,7.220,3.490,0.600,1.479,Condensing furnace,Natural Gas,good,11
+5113403,Livelong sk,1946.000,153.200,One and a half,1.740,6.440,1.840,4.172,Induced draft fan furnace,Natural Gas,medium,7
+5113852,RM of 214,2001.000,260.900,Two storeys,2.990,2.180,1.850,2.546,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,medium,10
+5114111,Peace Point,2016.000,243.800,One storey,2.990,2.280,0.200,0.894,Condensing furnace,Natural Gas,poor,0
+5114113,Canwood,1982.000,167.900,One storey,2.950,5.280,1.250,2.051,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,good,8
+5114732,Meadow Lake,1964.000,272.300,One storey,2.270,5.240,1.320,3.308,Condensing furnace,Propane,good,8
+5115359,Saskatoon,1985.000,216.400,One storey,2.950,8.350,0.580,2.825,Condensing furnace,Natural Gas,medium,1
+5115646,Regina,1955.000,173.300,One storey,1.870,7.670,2.770,3.913,Induced draft fan furnace,Natural Gas,good,8
+5115666,Ituna,1977.000,235.800,One storey,2.070,9.190,0.960,3.200,Condensing furnace,Propane,medium,1
+5115669,Grenfell,1994.000,385.800,One storey,3.150,3.050,2.450,1.411,Furnace with continuous pilot,Natural Gas,medium,1
+5115677,Regina,1977.000,178.500,One storey,2.260,4.730,0.740,4.175,Furnace with continuous pilot,Natural Gas,medium,7
+5115961,Saskatoon,1990.000,268.300,One storey,2.860,5.100,1.120,2.144,Condensing furnace,Natural Gas,medium,1
+5115979,SASKATOON,1973.000,155.400,One storey,1.990,7.500,0.560,3.030,Induced draft fan furnace,Natural Gas,medium,7
+5116015,SASKATOON,1962.000,290.700,Two storeys,2.050,2.460,0.080,7.216,Induced draft fan furnace,Natural Gas,poor,9
+5116037,REGINA,1994.000,235.200,Two storeys,2.890,7.770,1.390,2.883,Condensing furnace,Natural Gas,medium,10
+5116039,REGINA,1988.000,266.300,One storey,2.880,3.900,0.710,1.536,Condensing furnace,Natural Gas,medium,1
+5116096,Whitewood,1972.000,207.500,One storey,2.200,5.390,0.000,3.014,Furnace with continuous pilot,Natural Gas,medium,7
+5116104,Regina,1981.000,171.500,One storey,1.980,4.240,0.380,2.879,Condensing furnace,Natural Gas,medium,7
+5116107,Regina,1965.000,281.200,One storey,3.430,10.290,1.720,6.132,Condensing furnace,Natural Gas,poor,0
+5116113,Richardson,1960.000,219.300,One storey,2.070,8.510,0.050,2.031,Condensing heater,Natural Gas,medium,7
+5116173,Battleford,1972.000,176.200,One storey,2.690,0.910,1.100,3.250,Condensing furnace,Natural Gas,poor,6
+5116181,Saskatoon,2020.000,294.800,Two storeys,4.470,4.250,0.000,0.849,Condensing furnace,Natural Gas,medium,10
+5116192,Saskatoon,1986.000,283.700,Two storeys,3.120,3.720,2.960,3.403,Condensing furnace,Natural Gas,medium,10
+5116214,Moose Jaw,2009.000,277.800,One storey,3.080,5.320,1.560,1.128,Condensing furnace,Natural Gas,good,2
+5116222,Strasbourg,1969.000,195.900,One storey,2.020,3.940,0.360,4.046,Condensing furnace,Natural Gas,poor,6
+5116223,Caron,1970.000,243.700,One storey,2.010,1.750,1.830,3.153,Induced draft fan furnace,Natural Gas,poor,0
+5116224,Lumsden,1990.000,325.600,One storey,3.160,3.560,0.310,3.057,Condensing furnace,Natural Gas,poor,0
+5116227,Regina,1956.000,175.400,One storey,1.920,7.670,1.060,3.667,Condensing furnace,Natural Gas,good,8
+5116229,Regina,1966.000,162.600,One storey,1.700,8.850,1.310,7.319,Induced draft fan furnace,Natural Gas,poor,6
+5116232,Regina,1955.000,161.100,One storey,1.830,2.120,0.630,5.637,Condensing furnace,Natural Gas,poor,6
+5116862,Grand Coulee,1963.000,163.800,One storey,1.950,6.690,1.930,4.482,Condensing furnace,Natural Gas,medium,7
+5117201,Melville,1964.000,173.000,One storey,1.800,3.250,0.280,3.777,Condensing furnace,Natural Gas,poor,6
+5117206,Saskatoon,1979.000,203.800,One storey,2.030,7.110,1.460,3.260,Condensing furnace,Natural Gas,good,8
+5117208,Swift Current,1977.000,351.400,One storey,2.100,6.200,1.820,3.434,Condensing furnace,Natural Gas,medium,1
+5117210,Star City,1967.000,189.600,One storey,1.800,1.540,0.980,3.016,Condensing furnace,Natural Gas,poor,6
+5117213,Cranwood,1986.000,251.000,One storey,2.970,7.510,0.460,2.434,Condensing furnace,Natural Gas,medium,1
+5119427,RM of Laird,1946.000,303.200,Two storeys,2.800,2.100,0.560,2.448,Condensing furnace,Natural Gas,good,5
+5119562,Saskatoon,1984.000,298.700,Two storeys,2.940,6.440,1.790,2.470,Boiler  with continuous pilot,Natural Gas,good,11
+5119566,North Battleford,1972.000,179.800,One storey,2.080,4.140,1.850,5.900,Induced draft fan furnace,Natural Gas,medium,7
+5119606,Regina,1920.000,161.700,One and a half,1.300,2.920,0.220,6.197,Condensing furnace,Natural Gas,poor,3
+5119618,Regina,1975.000,238.700,Two storeys,2.040,4.900,0.000,5.426,Furnace with continuous pilot,Natural Gas,poor,9
+5120466,BIGGAR,1986.000,172.200,One storey,2.210,0.940,0.200,3.211,Furnace with continuous pilot,Natural Gas,poor,6
+5120554,RM of Torch river,1982.000,240.900,One storey,5.330,4.970,1.930,1.945,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,good,2
+5120566,Regina,2022.000,281.600,Two storeys,3.350,7.430,0.280,0.744,Condensing furnace,Natural Gas,good,11
+5121111,Moose Jaw,1976.000,216.200,Two storeys,2.040,10.390,1.220,5.564,Induced draft fan furnace,Natural Gas,poor,9
+5121227,Regina,1973.000,166.200,One storey,2.190,6.910,3.830,8.157,Induced draft fan furnace,Natural Gas,medium,7
+5121232,Regina,1911.000,218.000,Two storeys,1.040,6.470,2.350,5.925,Condensing furnace,Natural Gas,medium,4
+5121290,Regina,1969.000,193.100,One storey,2.090,4.870,1.310,4.398,Condensing furnace,Natural Gas,medium,7
+5121292,Regina,1974.000,226.500,One storey,1.980,5.540,2.060,2.856,Condensing furnace,Natural Gas,medium,1
+5121599,RM of Corman Park,2018.000,299.300,One storey,3.170,4.140,1.800,0.643,Condensing furnace,Natural Gas,good,2
+5121616,Saskatoon,1912.000,232.400,Two storeys,1.640,6.530,1.190,8.212,Condensing boiler,Natural Gas,medium,4
+5121627,Saskatoon,1973.000,211.100,One storey,2.030,7.750,2.010,4.460,Condensing furnace,Natural Gas,good,8
+5121633,Saskatoon,1975.000,178.000,One storey,2.270,5.550,2.820,2.278,Induced draft fan furnace,Natural Gas,good,8
+5121752,Lumsden,1950.000,309.300,One storey,2.380,3.490,2.040,5.383,Boiler  with continuous pilot,Natural Gas,poor,0
+5121767,Regina,1979.000,193.700,One storey,3.810,1.930,0.460,2.344,Condensing furnace,Natural Gas,poor,6
+5121794,Melfort,1993.000,282.000,Two storeys,3.060,6.320,2.630,2.872,Condensing furnace,Natural Gas,good,11
+5121796,RM of Prince Albert,1986.000,139.400,One storey,2.900,6.310,2.130,3.085,Condensing furnace,Natural Gas,good,8
+5121799,Prince Albert,1964.000,320.600,One storey,2.110,2.320,0.460,1.863,Condensing furnace,Natural Gas,poor,0
+5121809,Saskatoon,1965.000,213.600,One storey,1.950,7.950,1.960,6.002,Induced draft fan furnace,Natural Gas,medium,7
+5121811,Saskatoon,1962.000,166.200,One storey,1.770,7.010,2.860,3.959,Induced draft fan furnace,Natural Gas,good,8
+5121812,Swift Current,1966.000,183.800,One storey,1.710,4.040,0.090,3.862,Condensing furnace,Natural Gas,poor,6
+5123059,Saskatoon,1979.000,318.200,Two storeys,2.100,3.970,1.860,5.136,Heater w/ Induced draft fan,Natural Gas,poor,9
+5123060,Saskatoon,1978.000,144.300,One storey,2.080,5.290,2.800,2.063,Condensing furnace,Natural Gas,good,8
+5123063,Saskatoon,1967.000,190.400,One storey,1.790,3.320,2.010,3.199,Condensing furnace,Natural Gas,medium,7
+5123065,Furdale,1976.000,144.100,One storey,2.040,2.480,3.390,2.189,Condensing furnace,Natural Gas,medium,7
+5123067,RM of Willow Creek,1970.000,203.700,One storey,2.070,5.130,1.510,4.880,Induced draft fan furnace,Propane,medium,7
+5123068,Kinistino,2022.000,241.300,One storey,3.010,4.890,2.140,3.705,Electric boiler,Electricity,medium,1
+5123071,Swift Current,1987.000,299.000,One storey,2.930,5.700,1.650,1.648,Electric furnace,Electricity,good,2
+5123072,Regina,1990.000,234.400,One storey,2.960,8.690,4.790,2.572,Induced draft fan furnace,Natural Gas,good,2
+5123076,Saskatoon,1995.000,271.900,Two storeys,3.000,3.420,0.000,1.661,Condensing furnace,Natural Gas,poor,9
+5123250,PERDUE,1969.000,201.800,One storey,2.030,8.320,1.440,2.728,Induced draft fan furnace,Natural Gas,good,8
+5125405,RM of Invergordon,1928.000,253.400,Two storeys,2.330,2.280,0.060,2.959,Condensing furnace,Propane,good,5
+5125408,Domremy,1935.000,194.300,One and a half,1.840,2.190,0.820,7.575,Condensing furnace,Natural Gas,poor,3
+5125414,Regina,1976.000,139.200,One storey,2.190,4.050,0.400,2.985,Furnace with continuous pilot,Natural Gas,medium,7
+5125500,RM of Corman Park,2021.000,318.000,One storey,2.970,5.230,2.300,0.721,Condensing furnace,Natural Gas,good,2
+5125580,Regina,1800.000,273.800,One storey,2.200,2.610,1.830,5.521,Condensing furnace,Natural Gas,good,5
+5126342,Saskatoon,2013.000,397.600,Two storeys,3.010,1.090,0.420,1.245,Condensing furnace,Natural Gas,poor,9
+5126353,Tuxford,1975.000,228.500,One storey,3.380,5.280,1.600,4.172,Heater w/ Induced draft fan,Natural Gas,good,8
+5126725,Herbert,1990.000,333.200,One storey,4.360,4.130,2.010,1.850,Condensing furnace,Propane,good,2
+5126928,Regina,1966.000,213.000,One storey,3.000,9.420,0.140,3.784,Condensing furnace,Natural Gas,medium,7
+5126950,Saskatoon,1947.000,91.000,Two storeys,2.510,8.570,0.450,15.879,Condensing furnace,Natural Gas,poor,3
+5126961,Saskatoon,1951.000,165.300,One and a half,1.280,8.100,3.970,8.306,Condensing furnace,Natural Gas,poor,6
+5126962,Saskatoon,1987.000,237.200,One storey,2.970,3.970,3.470,2.143,Condensing furnace,Natural Gas,good,2
+5126964,Saskatoon,1954.000,168.200,Two storeys,1.800,4.110,0.440,3.250,Condensing furnace,Natural Gas,good,5
+5126969,Regina,1913.000,134.900,One and a half,1.700,1.540,0.090,12.088,Condensing furnace,Natural Gas,poor,3
+5126970,Regina,1978.000,189.600,One storey,2.090,7.170,0.080,3.742,Condensing furnace,Natural Gas,medium,7
+5126974,Moose Jaw,1959.000,254.800,One storey,1.790,6.450,2.480,2.955,Condensing furnace,Natural Gas,good,8
+5126976,White City,1985.000,231.200,One storey,2.910,5.810,0.460,3.033,Condensing furnace,Natural Gas,poor,0
+5126982,Regina,1960.000,235.000,One storey,1.810,0.380,2.280,4.183,Induced draft fan furnace,Natural Gas,poor,6
+5127751,SASKATOON,1988.000,152.500,One storey,1.980,8.780,1.770,4.073,Furnace with continuous pilot,Natural Gas,good,8
+5127756,SASKATOON,1976.000,190.400,Two storeys,1.820,7.900,1.840,3.666,Condensing furnace,Natural Gas,medium,10
+5127760,REGINA,1979.000,141.000,One storey,2.000,7.940,0.350,4.254,Condensing furnace,Natural Gas,medium,7
+5127843,Biggar,1952.000,169.600,One storey,1.960,7.380,4.360,4.218,Condensing furnace,Natural Gas,good,8
+5127848,Saskatoon,1987.000,165.900,One storey,2.990,3.680,0.340,4.823,Furnace with continuous pilot,Natural Gas,poor,6
+5127861,St Denis,1950.000,224.300,Two storeys,2.550,6.450,2.130,6.858,Mid-efficiency furnace (no dil. air),Oil,good,5
+5127870,Saskatoon,1928.000,132.800,One storey,2.280,3.120,1.080,3.511,Condensing furnace,Natural Gas,medium,7
+5128004,Regina,2017.000,236.300,Two storeys,3.150,9.020,1.920,0.890,Condensing furnace,Natural Gas,good,11
+5128108,Saskatoon,1975.000,161.200,One storey,2.190,9.210,1.670,4.688,Condensing furnace,Natural Gas,good,8
+5128112,Regina,1970.000,142.100,One storey,1.730,2.320,1.920,2.879,Condensing furnace,Natural Gas,medium,7
+5128118,Regina,1950.000,261.900,One storey,0.760,5.710,0.330,5.560,Condensing furnace,Natural Gas,poor,6
+5128128,Saskatoon,1983.000,235.000,Two storeys,3.090,4.130,2.380,3.153,Induced draft fan furnace,Natural Gas,medium,10
+5129873,Regina,1954.000,188.900,One storey,2.020,7.050,1.920,4.862,Condensing furnace,Natural Gas,medium,7
+5129876,Regina,1918.000,148.100,Two storeys,1.890,2.100,0.630,8.421,Condensing furnace,Natural Gas,poor,3
+5129878,Regina,1962.000,180.700,One storey,1.900,3.600,0.250,4.203,Induced draft fan furnace,Natural Gas,poor,6
+5130025,MOOSE JAW,1985.000,183.400,One storey,2.080,8.270,0.930,2.798,Condensing furnace,Natural Gas,good,8
+5130401,Shellbrook,1964.000,232.700,One storey,3.510,9.510,1.880,2.411,Condensing furnace,Natural Gas,good,8
+5130404,Paradise Hill,1952.000,171.400,One storey,1.440,4.490,1.680,2.315,Condensing furnace,Natural Gas,poor,0
+5130419,Saskatoon,1970.000,186.700,One storey,2.080,8.990,3.880,4.127,Condensing furnace,Natural Gas,good,8
+5131270,Wadena,1984.000,204.800,One storey,3.160,8.990,0.460,1.857,Condensing furnace,Natural Gas,good,2
+5131727,RM of Lakeside,2008.000,301.700,Two storeys,3.130,3.920,0.620,2.390,Condensing furnace,Natural Gas,medium,10
+5131736,Watson,1965.000,193.500,Two storeys,2.430,3.410,0.000,5.171,Furnace with continuous pilot,Natural Gas,medium,4
+5131738,RM of Bjorkdale,1976.000,192.200,One storey,3.100,2.960,0.080,1.698,Condensing furnace,Propane,medium,7
+5131771,Saskatoon,1933.000,171.000,One storey,2.140,4.880,2.680,9.486,Condensing furnace,Natural Gas,poor,6
+5131774,Macklin,1982.000,272.000,One storey,4.690,2.600,1.080,4.982,Furnace with continuous pilot,Natural Gas,poor,0
+5132277,SASKATOON,1976.000,158.300,One storey,2.210,2.030,2.000,2.812,Condensing furnace,Natural Gas,medium,7
+5132500,REGINA,1956.000,178.300,One storey,1.730,7.020,2.250,4.610,Condensing furnace,Natural Gas,medium,7
+5132501,REGINA,1976.000,177.200,One storey,1.980,2.090,1.110,2.687,Condensing furnace,Natural Gas,poor,6
+5132504,SASKATOON,1912.000,131.000,Two storeys,0.610,9.280,2.540,7.282,Induced draft fan furnace,Natural Gas,poor,3
+5132565,Dalmeny,1987.000,284.600,One storey,2.930,4.760,2.170,2.993,Condensing furnace,Natural Gas,medium,1
+5132784,Yorkton,1986.000,233.500,One storey,3.100,2.130,2.120,1.980,Condensing furnace,Natural Gas,poor,0
+5132786,Yorkton,1984.000,297.700,Two storeys,3.130,0.390,0.080,1.924,Furnace with continuous pilot,Natural Gas,poor,9
+5132798,Yorkton,1930.000,182.000,One and a half,1.790,3.980,0.300,4.665,Furnace with continuous pilot,Natural Gas,medium,4
+5132834,Corman Park,1980.000,168.100,One storey,3.150,3.200,2.200,3.256,Electric furnace,Electricity,good,8
+5132838,RM of Blucher,2017.000,347.100,One storey,3.090,6.470,2.790,0.739,Condensing heater,Natural Gas,good,2
+5132893,Kenaston,1965.000,173.600,One storey,2.870,8.620,1.220,3.370,Condensing furnace,Natural Gas,good,8
+5132916,Kenaston,2003.000,182.300,One storey,3.110,5.190,2.010,2.122,Induced draft fan furnace,Natural Gas,good,2
+5132920,Saskatoon,1996.000,145.200,One storey,1.710,8.640,0.910,9.613,Furnace with continuous pilot,Natural Gas,poor,6
+5132929,Craven,1985.000,244.100,Two storeys,3.120,4.680,0.350,4.606,Condensing furnace,Natural Gas,poor,9
+5132939,Buena Vista,1959.000,308.000,One storey,2.110,8.180,1.250,5.681,Condensing furnace,Natural Gas,poor,0
+5132946,Saskatoon,1989.000,329.100,One and a half,3.120,5.290,2.800,2.019,Condensing furnace,Natural Gas,good,11
+5132958,Lloydminster,1976.000,154.800,One storey,2.190,4.980,0.430,4.783,Induced draft fan furnace,Natural Gas,poor,6
+5133128,CATHEDRAL BLUFFS,1977.000,342.700,Two storeys,3.360,3.860,0.450,2.327,Condensing furnace,Natural Gas,medium,10
+5133320,Regina,1912.000,183.500,Two storeys,0.760,6.430,1.600,10.959,Induced draft fan furnace,Natural Gas,poor,3
+5133475,Moose Jaw,1972.000,230.200,Two storeys,2.060,4.150,2.020,2.818,Condensing furnace,Natural Gas,medium,10
+5133476,Saskatoon,1980.000,188.100,One storey,2.970,5.530,1.650,3.274,Condensing furnace,Natural Gas,good,8
+5133481,Saskatoon,1995.000,182.700,One storey,2.980,5.690,0.570,1.854,Condensing furnace,Natural Gas,medium,1
+5133489,Saskatoon,2000.000,176.700,Two storeys,3.420,8.380,0.000,1.826,Condensing heater,Natural Gas,medium,10
+5133494,Saskatoon,2022.000,393.200,Two storeys,3.040,5.530,1.880,0.787,Condensing furnace,Natural Gas,good,11
+5134078,MEADOW LAKE,1949.000,473.600,Two storeys,0.640,4.880,1.990,7.924,Furnace with continuous pilot,Natural Gas,poor,9
+5134970,Pilot Butte,1977.000,200.400,One storey,3.130,6.300,2.040,2.533,Condensing furnace,Natural Gas,good,8
+5135135,MARTENSVILLE,1960.000,185.800,One storey,3.300,5.750,0.400,2.489,Furnace with spark ignition,Natural Gas,good,8
+5135171,Saskatoon,1923.000,106.400,One storey,2.130,6.590,1.640,10.325,Condensing furnace,Natural Gas,poor,6
+5135749,Saskatoon,1984.000,194.400,One storey,2.040,4.280,0.770,1.959,Condensing furnace,Natural Gas,good,8
+5135940,SASKATOON,1988.000,161.500,One storey,3.030,5.050,1.960,3.410,Condensing furnace,Natural Gas,good,8
+5136111,Moose Jaw,1910.000,260.700,Three storeys,1.170,3.750,0.400,5.259,Induced draft fan furnace,Natural Gas,medium,4
+5136115,Regina,1912.000,351.500,Two storeys,1.340,3.880,0.430,6.148,Condensing furnace,Natural Gas,medium,4
+5136143,Macdowall,1981.000,207.000,One storey,3.110,4.000,0.320,3.184,Furnace with continuous pilot,Natural Gas,medium,7
+5136159,Swift Current,1979.000,189.100,One storey,2.060,3.470,1.850,4.894,Condensing furnace,Natural Gas,medium,7
+5136240,Regina,1974.000,174.300,One storey,2.080,4.300,1.750,1.968,Condensing furnace,Natural Gas,good,8
+5136837,Olsler,1985.000,168.100,One storey,3.170,5.100,0.000,1.577,Induced draft fan furnace,Natural Gas,medium,7
+5136853,Kipling,1996.000,189.500,One storey,3.170,3.710,1.820,2.287,Mid-efficiency furnace (no dil. air),Oil,medium,1
+5136856,Okla,1983.000,223.700,One storey,3.140,7.090,1.780,1.675,Mid-efficiency furnace (no dil. air),Oil,good,2
+5136859,RM of Laird,2016.000,320.400,One storey,3.050,6.420,1.140,1.250,Condensing boiler,Natural Gas,good,2
+5136862,Grand Coulee,1985.000,199.400,One storey,2.090,2.510,0.170,4.904,Condensing furnace,Natural Gas,poor,0
+5136863,Kindersley,1910.000,184.900,One storey,2.430,1.750,1.870,7.550,Furnace with continuous pilot,Natural Gas,poor,6
+5136864,Battleford,1977.000,242.200,One storey,2.050,3.800,1.890,3.151,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,poor,0
+5136865,Saskatoon,2015.000,194.300,Two storeys,2.990,4.280,1.180,1.880,Condensing furnace,Natural Gas,medium,10
+5136868,Saskatoon,1978.000,215.700,One storey,2.080,3.110,0.540,3.450,Condensing furnace,Natural Gas,medium,7
+5136869,Yorkton,1960.000,184.400,One storey,3.250,1.520,0.410,1.987,Condensing furnace,Natural Gas,poor,6
+5136872,Balcarres,1949.000,115.800,One storey,1.910,3.760,0.200,7.499,Condensing furnace,Natural Gas,poor,6
+5136873,Saskatoon,1960.000,237.700,One storey,1.790,6.430,0.320,3.728,Condensing furnace,Natural Gas,medium,7
+5136874,Saskatoon,1967.000,210.300,One storey,1.800,6.410,1.850,3.091,Condensing furnace,Natural Gas,good,8
+5136880,Dysart,1955.000,237.500,One storey,2.360,5.390,0.710,4.096,Furnace with continuous pilot,Natural Gas,medium,7
+5137187,SASKATOON,1993.000,264.400,Two storeys,3.000,4.790,4.260,2.672,Induced draft fan furnace,Natural Gas,good,11
+5137189,Saskatoon,1962.000,187.400,One storey,2.010,4.460,0.160,3.523,Furnace with continuous pilot,Natural Gas,poor,6
+5137578,KINDERSLEY,1996.000,282.100,Two storeys,3.410,2.100,0.000,2.553,Furnace with spark ignition,Natural Gas,poor,9
+5137848,Estevan ,1969.000,197.200,One storey,2.000,2.840,1.930,4.629,Condensing furnace,Natural Gas,medium,7
+5137926,Regina ,1950.000,162.000,One storey,1.880,8.620,1.820,4.422,Boiler  with spark ignition,Natural Gas,good,8
+5137937,Weyburn,2011.000,293.600,One storey,3.160,2.080,1.480,1.085,Condensing furnace,Natural Gas,poor,0
+5138083,Saskatoon,1972.000,230.500,Two storeys,2.100,8.000,2.140,3.298,Condensing furnace,Natural Gas,medium,10
+5138567,Lloydminster,2013.000,203.800,One storey,3.370,5.300,2.230,1.670,Condensing furnace,Natural Gas,good,2
+5138671,Saskatoon,2022.000,282.400,Two storeys,4.170,3.850,0.270,0.878,Condensing furnace,Natural Gas,good,11
+5138697,Regina,1994.000,255.000,Two storeys,2.830,7.260,2.100,1.958,Induced draft fan furnace,Natural Gas,good,11
+5138704,Swift Current,1977.000,192.100,One storey,2.250,2.100,1.990,2.193,Condensing furnace,Natural Gas,medium,7
+5138707,Swift Current,2016.000,286.700,One storey,3.210,5.490,3.120,0.793,Condensing furnace,Natural Gas,good,2
+5138712,Swift Current,1985.000,386.000,Two storeys,3.080,2.600,2.190,7.111,Heater w/ Induced draft fan,Natural Gas,poor,9
+5138713,Swift Current,1964.000,160.200,One storey,1.450,5.690,2.380,3.325,Condensing furnace,Natural Gas,good,8
+5138715,Dollard,1926.000,155.700,One and a half,1.290,4.300,2.220,4.470,Condensing furnace,Natural Gas,good,5
+5138721,Regina,1985.000,213.200,Two storeys,2.990,8.530,4.050,2.858,Condensing furnace,Natural Gas,good,11
+5138884,SASKATOON,1956.000,210.100,One storey,2.300,7.870,1.890,5.197,Condensing furnace,Natural Gas,medium,7
+5139135,Regina,1952.000,192.500,One storey,1.730,5.470,1.680,4.954,Condensing furnace,Natural Gas,medium,7
+5139171,Moose Jaw,1968.000,200.900,One storey,1.760,3.800,3.690,4.187,Induced draft fan furnace,Natural Gas,medium,7
+5139250,SASKATOON,1979.000,186.600,One storey,3.360,3.600,1.240,5.055,Condensing furnace,Natural Gas,medium,7
+5139580,REGINA,1961.000,159.300,One storey,1.800,4.090,2.090,3.657,Condensing furnace,Natural Gas,medium,7
+5139859,Strasbourg,1966.000,234.700,One storey,1.520,2.190,0.350,3.759,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,poor,6
+5140520,Moose Jaw,1996.000,231.900,One storey,4.320,2.340,0.000,3.236,Boiler  with continuous pilot,Natural Gas,poor,0
+5140598,Lang,1964.000,203.400,One storey,1.790,5.620,0.530,4.205,Condensing furnace,Natural Gas,medium,7
+5140599,Saskatoon,1977.000,154.000,One storey,2.070,7.700,0.630,2.806,Condensing furnace,Natural Gas,good,8
+5140602,Saskatoon,1957.000,170.100,One storey,3.120,6.970,1.010,3.522,Induced draft fan furnace,Natural Gas,good,8
+5140607,Saskatoon,1957.000,175.300,One storey,1.800,2.190,1.160,2.755,Condensing furnace,Natural Gas,poor,6
+5140617,Saskatoon,1983.000,193.100,Two storeys,2.950,3.410,0.190,5.105,Condensing furnace,Natural Gas,poor,9
+5140628,Saskatoon,1959.000,266.000,Two storeys,1.960,1.520,1.410,5.993,Induced draft fan furnace,Natural Gas,poor,9
+5140631,RM of Arborfield,1930.000,351.300,One and a half,2.430,2.710,0.250,8.881,Condensing furnace,Natural Gas,poor,3
+5140642,RM of Corman Park,1999.000,350.400,One storey,3.020,2.110,0.240,3.005,Condensing furnace,Natural Gas,poor,0
+5141061,Unity,1930.000,147.900,One and a half,2.090,8.240,0.370,12.225,Induced draft fan furnace,Natural Gas,poor,3
+5141647,SASKATOON,2000.000,238.700,One storey,2.820,3.290,2.040,2.017,Condensing furnace,Natural Gas,medium,1
+5141713,Saskatoon,1961.000,319.400,Two storeys,2.060,4.730,1.840,4.453,Induced draft fan furnace,Natural Gas,poor,9
+5141715,Saskatoon,1988.000,241.600,One storey,2.020,4.890,1.040,2.723,Condensing furnace,Natural Gas,medium,1
+5141818,Grandora,2016.000,290.900,Two storeys,6.710,4.470,1.990,1.241,Electric boiler,Electricity,good,11
+5142181,Beechy,1988.000,204.400,One storey,2.900,3.370,1.840,2.363,Furnace with continuous pilot,Natural Gas,medium,1
+5143039,Wakaw,1967.000,194.000,One storey,2.150,8.410,2.120,5.010,Condensing furnace,Natural Gas,good,8
+5143046,Saskatoon,1965.000,152.800,One storey,1.870,3.970,1.400,1.979,Condensing furnace,Natural Gas,good,8
+5143077,Regina,1964.000,193.300,One storey,1.680,4.000,1.850,2.648,Furnace with continuous pilot,Natural Gas,good,8
+5143098,Balgonie,1980.000,247.900,One storey,4.860,7.820,1.960,3.203,Condensing furnace,Natural Gas,good,2
+5143101,Lumsden,1969.000,226.100,One storey,2.620,6.990,3.550,2.469,Boiler  with continuous pilot,Natural Gas,good,2
+5143116,Saskatoon,2004.000,195.100,One storey,3.090,3.580,1.910,2.262,Induced draft fan furnace,Natural Gas,medium,1
+5143123,Biggar,1929.000,283.500,One and a half,1.960,3.540,0.080,5.807,Electric furnace,Electricity,medium,4
+5143364,WARMAN,2022.000,253.100,One storey,4.210,5.020,1.950,0.914,Condensing furnace,Natural Gas,good,2
+5143755,Saskatoon,1985.000,294.000,Two storeys,3.130,6.750,2.250,2.415,Condensing furnace,Natural Gas,good,11
+5143769,TISDALE,1973.000,169.000,Two storeys,3.520,3.770,1.850,3.903,Condensing furnace,Natural Gas,medium,10
+5143814,Regina,1965.000,231.800,One storey,1.790,1.810,0.120,3.892,Induced draft fan furnace,Natural Gas,poor,6
+5143816,Buena Vista,1980.000,236.200,One storey,2.980,1.450,2.000,8.241,Condensing furnace,Propane,poor,0
+5143818,Govan,1962.000,219.500,One storey,2.050,3.490,0.320,4.083,Induced draft fan furnace,Natural Gas,poor,6
+5143934,Hague,1977.000,260.600,One storey,2.110,5.120,1.240,3.092,Induced draft fan furnace,Natural Gas,medium,1
+5143936,Saskatoon,1911.000,163.200,One and a half,1.820,7.010,2.230,6.948,Condensing furnace,Natural Gas,good,5
+5143939,Saskatoon,2019.000,189.100,Two storeys,3.180,5.460,1.980,1.503,Condensing furnace,Natural Gas,good,11
+5144726,Eston,2013.000,373.600,One storey,3.030,2.090,2.990,0.660,Condensing furnace,Propane,medium,1
+5144766,NIPAWIN,1979.000,209.900,One storey,3.360,1.540,0.000,4.092,Condensing furnace,Natural Gas,poor,6
+5145923,Saskatoon,1967.000,232.200,Two storeys,2.270,8.100,4.440,4.189,Condensing furnace,Natural Gas,medium,10
+5145943,Saskatoon,1973.000,142.200,One storey,2.020,3.270,0.050,3.771,Induced draft fan furnace,Natural Gas,poor,6
+5145950,Saskatoon,2003.000,337.300,Two storeys,3.070,4.630,0.920,1.324,Condensing furnace,Natural Gas,good,11
+5145955,Saskatoon,2016.000,162.900,Two storeys,3.110,3.850,0.450,1.441,Condensing furnace,Natural Gas,medium,10
+5145983,RM of Nipawin,2016.000,248.800,One storey,2.920,0.730,0.140,1.522,Electric furnace,Electricity,poor,0
+5146385,MARTENSVILLE,2014.000,193.300,Two storeys,3.370,8.310,1.990,1.268,Condensing furnace,Natural Gas,good,11
+5146472,Wilkie,1994.000,319.700,One storey,3.160,7.140,1.840,1.609,Induced draft fan furnace,Natural Gas,good,2
+5146524,Saskatoon,1984.000,192.400,One storey,2.960,4.930,1.680,2.763,Condensing furnace,Natural Gas,good,8
+5146630,Regina ,1961.000,167.200,One storey,1.480,4.840,0.000,4.078,Induced draft fan furnace,Natural Gas,poor,6
+5146635,White City,1976.000,215.400,One storey,7.290,6.550,1.870,3.053,Condensing furnace,Natural Gas,good,2
+5147455,Saskatoon,1973.000,179.200,One storey,2.960,3.730,0.940,2.198,Condensing furnace,Natural Gas,good,8
+5148153,Skyview Estates,2022.000,342.500,Two storeys,3.000,4.150,1.950,0.836,Condensing furnace,Natural Gas,good,11
+5148154,Saskatoon,1978.000,174.200,One storey,2.080,3.630,0.910,3.217,Induced draft fan furnace,Natural Gas,medium,7
+5148203,Saskatoon,1988.000,253.900,One storey,3.050,4.820,2.250,1.959,Condensing furnace,Natural Gas,good,2
+5148240,SASKATOON,1927.000,201.000,Two storeys,1.880,5.690,1.890,5.356,Condensing furnace,Natural Gas,good,5
+5148280,Saskatoon,1949.000,137.300,One storey,1.960,3.890,0.620,3.892,Induced draft fan furnace,Natural Gas,medium,7
+5148284,Martensville,2010.000,205.700,One storey,3.110,5.960,0.400,0.815,Condensing furnace,Natural Gas,good,2
+5148446,Saskatoon,1968.000,194.900,Two storeys,1.810,3.710,0.400,5.484,Induced draft fan furnace,Natural Gas,poor,9
+5148448,Saskatoon,1954.000,224.500,One storey,1.780,0.390,0.110,2.068,Condensing furnace,Natural Gas,poor,6
+5148460,Saskatoon,1979.000,175.300,One storey,2.070,4.580,1.960,2.807,Condensing furnace,Natural Gas,good,8
+5148461,Saskatoon,2014.000,176.800,Two storeys,3.000,4.170,2.580,1.178,Condensing furnace,Natural Gas,good,11
+5148464,Regina,1965.000,212.400,One storey,3.220,5.850,1.700,3.787,Condensing furnace,Natural Gas,good,8
+5148467,Saskatoon,1968.000,212.400,One storey,1.800,8.030,0.250,3.207,Condensing furnace,Natural Gas,medium,7
+5148507,Saskatoon,1985.000,337.200,Two storeys,3.110,3.680,0.050,2.257,Condensing furnace,Natural Gas,poor,9
+5148700,Saskatoon,1997.000,180.800,One storey,3.020,4.940,1.940,2.918,Condensing furnace,Natural Gas,medium,1
+5149758,Martensville,1994.000,249.300,Two storeys,3.010,3.170,0.460,2.949,Condensing furnace,Natural Gas,poor,9
+5149764,Conquest,1982.000,249.500,One storey,2.170,7.960,1.760,3.939,Condensing heater,Natural Gas,medium,1
+5149847,Saskatoon,1955.000,118.800,One storey,1.930,3.720,0.270,3.518,Furnace with continuous pilot,Natural Gas,poor,6
+5149851,RM of Vanscoy,1912.000,244.700,Two storeys,2.200,5.080,1.760,7.768,Mid-efficiency furnace (no dil. air),Oil,medium,4
+5149854,Debden,1975.000,198.300,One storey,2.030,8.620,2.310,2.494,Furnace with spark ignition,Natural Gas,good,8
+5149973,Saskatoon,2009.000,278.300,One storey,3.090,1.540,1.430,1.078,Condensing furnace,Natural Gas,poor,0
+5150188,SASKATOON,1996.000,220.700,One storey,2.840,2.270,3.260,2.861,Induced draft fan furnace,Natural Gas,poor,0
+5150194,SASKATOON,1985.000,250.700,Two storeys,3.070,6.940,1.530,3.655,Condensing furnace,Natural Gas,medium,10
+5150509,Saskatoon,1960.000,85.300,One storey,1.710,8.300,2.180,7.200,Condensing furnace,Natural Gas,medium,7
+5151324,Regina,1960.000,161.100,One storey,1.820,5.400,2.590,2.277,Condensing furnace,Natural Gas,good,8
+5151328,Regina,1959.000,161.100,One storey,1.490,5.370,0.470,4.760,Furnace with continuous pilot,Natural Gas,poor,6
+5151349,Moose Jaw,1950.000,178.500,One and a half,1.970,3.550,0.090,11.276,Condensing furnace,Natural Gas,poor,6
+5151355,Fife Lake,1976.000,258.200,One storey,3.610,4.180,0.100,1.764,Condensing furnace,Natural Gas,poor,0
+5151544,Regina,1985.000,192.700,One storey,3.070,3.700,0.410,2.330,Furnace with continuous pilot,Natural Gas,medium,7
+5151551,Regina,1981.000,222.400,Two storeys,3.010,2.670,1.860,4.994,Condensing furnace,Natural Gas,poor,9
+5151573,Bengough,1979.000,277.100,One storey,2.140,6.000,0.290,3.538,Condensing furnace,Natural Gas,poor,0
+5152217,Harris,1984.000,147.000,One storey,2.990,5.500,2.460,2.015,Condensing furnace,Natural Gas,good,8
+5152225,Saskatoon,1995.000,204.000,One storey,2.950,7.170,0.380,1.822,Condensing furnace,Natural Gas,medium,1
+5152486,Lumsden,2020.000,279.200,One storey,3.150,6.590,2.060,0.687,Electric furnace,Electricity,good,2
+5152990,Delmas,1986.000,310.600,One storey,3.040,0.700,0.870,2.526,Induced draft fan furnace,Natural Gas,poor,0
+5152992,Maidstone,1986.000,195.600,One storey,3.080,4.950,0.210,4.436,Condensing furnace,Natural Gas,poor,0
+5153317,Yorkton,2005.000,238.600,One storey,3.090,0.680,0.880,1.341,Condensing furnace,Natural Gas,poor,0
+5153700,Regina,1993.000,249.500,Two storeys,3.020,2.140,1.540,2.329,Furnace with continuous pilot,Natural Gas,medium,10
+5154661,Regina,1958.000,170.900,One storey,1.950,5.000,1.980,5.963,Induced draft fan furnace,Natural Gas,medium,7
+5154744,Sovereign,1973.000,261.300,One storey,3.390,8.720,1.230,2.550,Condensing furnace,Natural Gas,good,2
+5154747,Saskatoon,1977.000,227.300,Two storeys,3.210,5.060,4.370,2.960,Condensing furnace,Natural Gas,good,11
+5154752,SASKATOON,1987.000,302.600,Two storeys,2.000,4.740,1.580,1.952,Condensing furnace,Natural Gas,medium,10
+5154755,Saskatoon,2012.000,183.700,One storey,2.860,5.870,0.560,1.103,Condensing furnace,Natural Gas,good,2
+5154827,Saskatoon,1965.000,171.000,Two storeys,1.800,3.360,0.000,2.325,Condensing furnace,Natural Gas,good,5
+5154839,RM of Edenwold,1995.000,659.600,One storey,3.000,3.590,0.000,1.900,Condensing furnace,Natural Gas,poor,9
+5155217,SASKATOON,1969.000,186.600,One storey,2.280,4.760,1.800,3.324,Condensing furnace,Natural Gas,good,8
+5155292,Saskatoon,1972.000,147.200,One storey,1.700,4.880,2.810,3.282,Condensing furnace,Natural Gas,good,8
+5155620,Regina,1979.000,154.900,One storey,2.070,3.930,1.850,2.494,Condensing furnace,Natural Gas,good,8
+5155678,REGINA,1961.000,196.600,One storey,2.500,4.700,1.780,5.500,Condensing furnace,Natural Gas,medium,7
+5155830,Saskatoon,1965.000,237.700,One storey,2.220,7.260,0.110,2.428,Condensing furnace,Natural Gas,medium,7
+5156207,Saskatoon,1962.000,169.300,One storey,2.360,0.380,2.010,3.744,Condensing furnace,Natural Gas,poor,6
+5156241,Saskatoon,1955.000,113.100,One storey,1.850,2.100,0.090,4.443,Condensing furnace,Natural Gas,poor,6
+5156412,Regina,1985.000,239.000,Two storeys,2.970,4.620,1.930,3.301,Furnace with continuous pilot,Natural Gas,medium,10
+5156501,Saskatoon,2000.000,209.000,One storey,2.970,4.150,0.730,2.108,Induced draft fan furnace,Natural Gas,medium,1
+5156508,Saskatoon,1984.000,230.800,One storey,2.870,3.380,1.020,3.179,Condensing furnace,Natural Gas,poor,0
+5156714,REGINA,1983.000,238.300,Two storeys,2.900,6.710,2.370,5.075,Condensing furnace,Natural Gas,medium,10
+5156722,REGINA,1927.000,125.100,Two storeys,2.070,4.860,0.670,9.111,Condensing furnace,Natural Gas,medium,4
+5156724,REGINA,1982.000,157.100,One storey,2.910,6.430,2.190,3.040,Condensing furnace,Natural Gas,good,8
+5156725,REGINA,1984.000,241.300,Two storeys,2.900,4.280,0.080,2.594,Condensing furnace,Natural Gas,poor,9
+5157042,Balgonie,1965.000,285.000,One storey,2.900,3.860,2.010,4.224,Condensing furnace,Natural Gas,medium,7
+5157302,Saskatoon,1981.000,246.800,Two storeys,3.710,2.320,0.490,2.633,Condensing furnace,Natural Gas,poor,9
+5157336,Yorkton,1997.000,254.000,One storey,3.020,11.060,1.950,1.890,Condensing furnace,Natural Gas,good,2
+5157341,Saskatoon,1963.000,210.200,One storey,1.810,5.900,1.950,2.553,Condensing furnace,Natural Gas,good,8
+5157342,Saskatoon,1997.000,291.600,Two storeys,2.920,3.290,0.240,3.264,Condensing furnace,Natural Gas,poor,9
+5157348,Preeceville,1979.000,144.300,One storey,2.980,6.400,0.390,2.009,Induced draft fan furnace,Natural Gas,good,8
+5157351,Saskatoon,1979.000,269.600,Two storeys,2.980,2.120,0.350,2.995,Condensing furnace,Natural Gas,poor,9
+5157352,Saskatoon,1967.000,171.800,One storey,2.070,2.440,0.410,3.836,Condensing furnace,Natural Gas,poor,6
+5157372,SASKATOON,1963.000,187.400,One storey,1.890,4.250,0.520,3.331,Condensing furnace,Natural Gas,medium,7
+5157375,SASKATOON,1985.000,306.300,Two storeys,2.980,8.730,3.380,3.013,Condensing furnace,Natural Gas,good,11
+5157377,SASKATOON,2006.000,199.300,Two storeys,2.900,1.440,0.070,1.277,Condensing furnace,Natural Gas,poor,9
+5157509,Saskatoon,1962.000,175.300,One storey,2.030,8.650,1.850,3.493,Induced draft fan furnace,Natural Gas,good,8
+5158582,SASKATOON,1967.000,209.800,One storey,1.890,5.610,2.540,3.326,Condensing furnace,Natural Gas,good,8
+5158585,MOOSE JAW,1984.000,356.800,Two storeys,4.060,5.850,2.620,1.579,Condensing furnace,Natural Gas,good,11
+5159893,Grandora,1983.000,225.200,One storey,2.930,6.770,1.310,3.223,Condensing furnace,Natural Gas,medium,1
+5160858,Warman,1957.000,180.000,Two storeys,2.160,7.570,1.160,2.780,Condensing furnace,Natural Gas,good,5
+5162220,Saskatoon,1987.000,263.400,Two storeys,2.040,5.220,1.370,1.930,Condensing furnace,Natural Gas,medium,10
+5162221,Vanscoy,1985.000,455.300,One and a half,4.300,1.430,1.270,2.923,Condensing furnace,Natural Gas,poor,9
+5162222,Saskatoon,1946.000,184.900,One storey,2.080,1.590,0.830,17.112,Furnace with continuous pilot,Natural Gas,poor,6
+5162223,RM of Grant,2014.000,169.600,One storey,2.690,3.610,1.190,1.948,Electric boiler,Electricity,medium,1
+5162224,Melfort,1996.000,229.800,One storey,2.960,6.680,3.720,2.680,Condensing furnace,Natural Gas,good,2
+5162225,RM of Turtle River,1983.000,279.600,Two storeys,3.690,2.050,1.830,3.625,Condensing furnace,Propane,poor,9
+5162228,Saskatoon,1978.000,136.700,One storey,2.080,6.540,2.080,4.540,Induced draft fan furnace,Natural Gas,medium,7
+5162229,Saskatoon,1969.000,365.000,Two storeys,3.040,4.910,0.000,3.350,Condensing furnace,Natural Gas,poor,9
+5162272,Saskatoon,2014.000,274.500,One storey,3.240,4.760,1.390,1.199,Condensing furnace,Natural Gas,good,2
+5162430,Saskatoon,1997.000,224.400,One storey,2.970,4.300,0.690,1.469,Condensing furnace,Natural Gas,medium,1
+5163771,Regina,1994.000,254.400,Two storeys,3.010,4.910,0.890,1.740,Condensing furnace,Natural Gas,good,11
+5163810,Regina,1955.000,187.100,One storey,1.870,4.380,0.520,4.451,Condensing furnace,Natural Gas,poor,6
+5163828,Saskatoon,1969.000,204.500,One storey,1.700,4.940,0.540,3.206,Condensing furnace,Natural Gas,medium,7
+5164059,Swift Current,1965.000,161.100,One storey,1.620,4.150,0.250,5.760,Condensing furnace,Natural Gas,poor,6
+5164129,Regina,1997.000,232.300,One storey,3.060,4.470,0.920,1.667,Furnace with spark ignition,Natural Gas,medium,1
+5164875,Regina,1979.000,301.700,One storey,2.060,9.410,1.300,2.150,Condensing furnace,Natural Gas,good,2
+5165759,RM of Canwood,1984.000,257.700,Two storeys,2.740,5.130,0.340,6.031,Condensing heater,Natural Gas,poor,9
+5165865,Rosetown,1919.000,323.000,Two storeys,2.450,6.500,1.310,6.574,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,good,5
+5165987,North Battleford,1972.000,211.000,One storey,1.950,4.940,0.580,4.323,Condensing furnace,Natural Gas,medium,7
+5166547,RM of St Louis,1940.000,275.400,One storey,1.990,5.040,0.000,6.691,Furnace with continuous pilot,Natural Gas,poor,6
+5166548,Prince Albert,1976.000,132.400,One storey,2.020,3.770,2.340,3.082,Furnace with continuous pilot,Natural Gas,good,8
+5166560,Manitou Beach,1964.000,170.200,One storey,1.980,4.710,1.650,2.309,Condensing furnace,Natural Gas,good,8
+5166597,Watrous,2018.000,130.200,One storey,3.160,3.690,0.470,3.291,Condensing furnace,Propane,poor,0
+5166603,Swift Current,2010.000,349.500,One storey,3.050,7.910,1.900,2.359,Condensing heater,Natural Gas,good,2
+5166605,Regina,1991.000,224.000,One storey,2.950,8.060,1.070,3.119,Furnace with continuous pilot,Natural Gas,medium,1
+5167316,Regina,1960.000,180.900,One storey,2.190,4.030,0.360,3.952,Induced draft fan furnace,Natural Gas,medium,7
+5168504,Saskatoon,2004.000,283.100,Two storeys,3.000,2.190,0.690,2.270,Condensing furnace,Natural Gas,poor,9
+5169381,Kamsack,1966.000,187.000,One storey,3.330,5.350,2.410,2.263,Boiler  with continuous pilot,Natural Gas,good,8
+5169382,RM 344,1918.000,313.400,Two and a half,2.470,3.510,1.010,5.612,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,good,5
+5169422,Regina,1958.000,282.400,Two storeys,1.810,7.460,2.320,3.930,Condensing furnace,Natural Gas,poor,9
+5169429,Wakaw,2016.000,229.700,One storey,3.820,8.080,2.020,2.151,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,good,2
+5170104,Regina,1957.000,207.800,One storey,1.870,6.540,1.620,2.991,Induced draft fan furnace,Natural Gas,good,8
+5170108,Regina,1970.000,460.800,One and a half,2.100,3.290,1.850,6.769,Induced draft fan furnace,Natural Gas,poor,9
+5170338,Craven,2005.000,326.100,Two storeys,3.170,5.530,2.550,1.778,Condensing furnace,Natural Gas,good,11
+5170358,Regina,2008.000,167.500,One storey,3.250,0.760,0.450,1.982,Condensing furnace,Natural Gas,poor,0
+5170424,Assiniboia,1979.000,223.100,One storey,3.030,3.520,4.990,3.341,Furnace with continuous pilot,Natural Gas,medium,1
+5170509,Regina,1977.000,224.300,One storey,2.400,6.970,2.930,1.112,Condensing furnace,Natural Gas,good,8
+5170510,Regina,1986.000,224.800,Two storeys,2.970,3.990,1.990,4.716,Induced draft fan furnace,Natural Gas,poor,9
+5171453,ALBERTVILLE,1946.000,226.400,One and a half,2.320,2.090,1.840,7.286,Furnace with spark ignition,Natural Gas,medium,4
+5172433,RM of Prince Albert,2000.000,216.900,Two storeys,2.930,6.870,2.060,4.401,Induced draft fan furnace,Natural Gas,medium,10
+5172435,Saskatoon,1955.000,169.000,One storey,1.790,8.300,2.520,2.957,Condensing furnace,Natural Gas,good,8
+5172436,Saskatoon,1946.000,117.700,One storey,1.740,6.040,1.840,8.727,Induced draft fan furnace,Natural Gas,poor,6
+5173930,Delisle,1918.000,190.800,Two storeys,2.100,3.580,0.650,7.897,Condensing furnace,Natural Gas,medium,4
+5173932,Saskatoon,1984.000,221.800,One storey,2.880,5.260,1.660,2.514,Condensing furnace,Natural Gas,medium,1
+5174529,MOOSE JAW,1992.000,189.700,Two storeys,2.980,2.180,0.360,2.715,Induced draft fan furnace,Natural Gas,poor,9
+5175189,Saskatoon,1951.000,168.200,One storey,1.860,5.310,0.000,4.262,Condensing furnace,Natural Gas,poor,6
+5176006,Saskatoon,1976.000,138.500,One storey,2.150,4.140,2.840,3.431,Condensing furnace,Natural Gas,good,8
+5177266,SASKATOON,1965.000,220.300,One storey,2.280,6.400,2.200,3.331,Condensing furnace,Natural Gas,good,8
+5178267,PRINCE ALBERT,1983.000,190.400,One storey,3.130,4.890,0.560,2.133,Furnace with spark ignition,Natural Gas,good,8
+5178323,Regina,1908.000,254.600,Two and a half,1.620,5.710,0.200,8.223,Induced draft fan boiler,Natural Gas,poor,3
+5178345,Prince Albert,1981.000,259.500,One storey,2.970,0.940,1.500,2.885,Boiler  with continuous pilot,Natural Gas,poor,0
+5179503,Regina,1982.000,132.100,One storey,1.980,6.570,1.370,4.457,Condensing furnace,Natural Gas,medium,7
+5179629,SASKATOON,1983.000,167.300,One storey,3.130,8.330,2.150,3.350,Condensing furnace,Natural Gas,good,8
+5179912,Hafford,1917.000,225.500,Two storeys,0.890,6.210,1.840,11.902,Condensing furnace,Natural Gas,poor,3
+5179929,North Battleford,1956.000,189.900,Two storeys,1.800,4.130,1.940,6.856,Furnace with continuous pilot,Natural Gas,medium,4
+5180652,REGINA,1983.000,256.500,One storey,3.050,4.620,2.070,3.612,Condensing furnace,Natural Gas,medium,1
+5180653,REGINA,1979.000,146.000,One storey,1.980,6.450,0.300,3.469,Condensing furnace,Natural Gas,medium,7
+5180655,REGINA,1994.000,262.600,Two storeys,2.940,4.760,0.410,2.117,Condensing furnace,Natural Gas,medium,10
+5180656,REGINA,1958.000,202.600,One storey,2.090,2.290,1.670,4.331,Induced draft fan furnace,Natural Gas,poor,6
+5180838,Yorkton,1958.000,188.600,One storey,3.050,7.050,2.450,3.490,Induced draft fan furnace,Natural Gas,good,8
+5180847,Yorkton,1968.000,237.900,One storey,2.070,5.470,0.740,4.308,Condensing furnace,Natural Gas,medium,7
+5180869,Yorkton,1970.000,148.600,One storey,2.190,5.760,2.350,3.795,Furnace with continuous pilot,Natural Gas,good,8
+5180883,Good Spirit Lake ,2011.000,338.000,Two storeys,3.820,5.740,3.300,2.082,Electric furnace,Electricity,good,11
+5180896,PRINCE ALBERT,1977.000,164.500,One storey,2.080,5.290,0.090,2.241,Furnace with continuous pilot,Natural Gas,medium,7
+5180912,Regina,1984.000,256.200,Two storeys,2.970,3.540,0.240,2.381,Condensing furnace,Natural Gas,poor,9
+5180927,Lumsden,1976.000,169.400,One storey,2.000,3.530,0.290,3.409,Condensing furnace,Natural Gas,poor,6
+5180943,Regina,2010.000,259.600,One storey,3.030,3.430,2.870,1.440,Condensing furnace,Natural Gas,good,2
+5180955,Regina,1954.000,181.200,One storey,1.900,1.610,2.070,4.471,Induced draft fan furnace,Natural Gas,poor,6
+5180975,Saskatoon,1928.000,156.100,One storey,2.210,6.690,1.830,6.738,Induced draft fan furnace,Natural Gas,medium,7
+5180987,Prince Albert,1986.000,161.200,One storey,2.900,6.820,2.030,4.574,Furnace with continuous pilot,Natural Gas,good,8
+5182106,RM of St. Peters,1975.000,175.300,One storey,2.070,4.610,2.060,2.835,Electric furnace,Electricity,good,8
+5182107,Crossmount,2014.000,281.700,One storey,2.970,8.720,1.060,1.166,Condensing furnace,Natural Gas,good,2
+5182110,RM of Fish Creek,1960.000,245.300,One and a half,2.660,5.850,1.650,5.117,Mid-efficiency furnace (no dil. air),Oil,medium,7
+5182264,Saskatoon,1976.000,155.400,One storey,3.150,2.790,0.320,6.077,Condensing furnace,Natural Gas,poor,6
+5183919,SASKATOON,1957.000,187.800,One storey,2.120,4.700,0.670,3.702,Furnace with spark ignition,Natural Gas,medium,7
+5185344,Lloydminster,1949.000,224.400,One and a half,1.990,3.010,1.110,10.095,Condensing furnace,Natural Gas,poor,3
+5187566,Regina,1993.000,268.100,Two storeys,2.900,4.150,0.320,3.226,Induced draft fan furnace,Natural Gas,poor,9
+5187927,Wolseley,1980.000,210.900,One storey,4.500,6.170,1.890,2.255,Condensing furnace,Natural Gas,good,2
+5187948,Regina,1969.000,206.100,Two storeys,1.690,4.910,1.210,8.750,Condensing furnace,Natural Gas,poor,9
+5187956,Regina,1986.000,235.700,Two storeys,3.060,4.270,1.920,4.102,Furnace with continuous pilot,Natural Gas,medium,10
+5187973,Fort Qu'Appelle,1960.000,125.400,Two storeys,2.100,3.990,1.830,7.275,Furnace with continuous pilot,Natural Gas,medium,4
+5187978,Saskatoon,1979.000,245.100,One storey,2.090,7.850,1.240,3.161,Condensing furnace,Natural Gas,medium,1
+5187991,Saskatoon,1946.000,129.600,One storey,1.930,6.620,2.180,8.031,Furnace with continuous pilot,Natural Gas,poor,6
+5187996,Saskatoon,1994.000,256.300,Two storeys,3.000,4.150,1.850,1.995,Induced draft fan furnace,Natural Gas,good,11
+5188018,Saskatoon,1982.000,314.800,Two storeys,2.980,5.860,0.000,2.336,Condensing furnace,Natural Gas,medium,10
+5188473,Swift Current,1924.000,272.600,One and a half,1.760,1.050,1.880,6.481,Electric boiler,Electricity,poor,3
+5188845,REGINA,1953.000,167.200,Two storeys,2.730,1.560,0.080,7.300,Condensing furnace,Natural Gas,poor,3
+5188922,Saskatoon,1983.000,212.100,One storey,2.980,4.070,0.320,2.249,Condensing furnace,Natural Gas,poor,0
+5188934,Saskatoon,1969.000,286.600,One storey,3.210,5.890,2.810,1.975,Condensing furnace,Natural Gas,good,2
+5188941,Yorkton,1949.000,121.900,One storey,2.560,5.090,0.850,4.151,Condensing furnace,Natural Gas,medium,7
+5188952,Warman,1973.000,229.400,One storey,2.060,9.660,1.910,2.108,Induced draft fan furnace,Natural Gas,good,8
+5188955,Saskatoon,1979.000,179.600,One storey,2.050,4.650,2.450,4.644,Induced draft fan furnace,Natural Gas,medium,7
+5188961,REGINA,2000.000,174.600,One storey,2.930,4.150,2.160,2.847,Induced draft fan furnace,Natural Gas,medium,1
+5189527,Regina,1980.000,223.000,One storey,2.200,1.930,1.320,10.519,Condensing furnace,Natural Gas,poor,0
+5189671,Regina,2012.000,184.400,One storey,3.060,3.610,1.120,1.422,Condensing furnace,Natural Gas,medium,1
+5189691,Dundurn,1964.000,304.600,One storey,2.110,1.540,2.040,2.687,Induced draft fan furnace,Natural Gas,poor,0
+5189759,Regina,1969.000,276.500,Two storeys,2.210,4.920,1.700,2.643,Induced draft fan furnace,Natural Gas,medium,10
+5189768,Regina,1968.000,182.300,One storey,1.800,7.870,0.450,2.535,Furnace with continuous pilot,Natural Gas,medium,7
+5189827,Moose Jaw,1952.000,102.600,One storey,2.180,10.400,2.110,4.502,Induced draft fan furnace,Natural Gas,good,8
+5189863,Sakatoon,2021.000,246.000,Two storeys,3.060,3.400,2.210,1.739,Condensing furnace,Natural Gas,good,11
+5191161,Saskatoon,1928.000,227.700,Three storeys,1.930,7.440,1.840,5.137,Boiler  with continuous pilot,Natural Gas,good,5
+5192454,Saskatoon,1947.000,152.500,One and a half,2.200,7.250,1.890,10.171,Condensing furnace,Natural Gas,poor,6
+5192474,Regina,1958.000,172.800,One storey,1.900,2.770,0.000,4.862,Induced draft fan furnace,Natural Gas,poor,6
+5192515,Regina,1963.000,186.100,One storey,2.190,6.930,1.880,3.824,Induced draft fan furnace,Natural Gas,good,8
+5192573,RM of Laird,1998.000,179.600,One storey,3.140,5.270,3.130,3.177,Condensing heater,Natural Gas,good,2
+5194046,Saskatoon,1978.000,287.100,One storey,3.820,7.080,3.670,1.367,Induced draft fan furnace,Natural Gas,good,2
+5194055,SASKATOON,1978.000,187.800,One storey,2.030,6.340,0.480,5.688,Condensing furnace,Natural Gas,poor,6
+5194056,SASKATOON,1914.000,201.000,Two storeys,2.030,2.100,1.820,6.134,Induced draft fan furnace,Natural Gas,medium,4
+5194062,Saskatoon,1979.000,273.300,Two storeys,3.000,6.050,1.650,5.010,Condensing furnace,Natural Gas,poor,9
+5194072,Saskatoon,2000.000,241.100,One storey,2.870,4.820,1.030,1.909,Induced draft fan furnace,Natural Gas,medium,1
+5194083,Warman,1925.000,83.400,Two storeys,2.060,5.690,1.960,10.055,Condensing furnace,Natural Gas,medium,4
+5194096,REGINA,1983.000,211.400,One storey,2.850,6.650,0.370,3.330,Condensing furnace,Natural Gas,poor,0
+5194107,Regina,1973.000,255.700,One storey,1.970,3.860,1.860,2.387,Condensing furnace,Natural Gas,medium,1
+5194531,Swift Current,1969.000,189.200,One storey,1.870,5.450,1.870,3.359,Induced draft fan furnace,Natural Gas,good,8
+5194537,Turtlefort,2007.000,255.900,One storey,3.080,5.260,0.400,2.000,Electric furnace,Electricity,medium,1
+5194544,Big River,1982.000,147.600,One storey,3.130,4.900,1.840,2.551,Condensing furnace,Natural Gas,good,8
+5194545,Martensville,2008.000,203.300,Two storeys,2.990,4.130,0.370,1.391,Condensing furnace,Natural Gas,medium,10
+5194551,Saskatoon,1900.000,84.300,One storey,1.750,3.570,0.450,11.173,Furnace with continuous pilot,Natural Gas,poor,6
+5194559,RM of Meota,1983.000,227.400,One storey,2.690,4.150,0.340,1.998,Condensing furnace,Natural Gas,poor,0
+5195188,Saskatoon,1983.000,192.400,One storey,2.920,7.480,2.060,3.094,Condensing furnace,Natural Gas,good,8
+5195206,Regina,1959.000,182.300,One storey,1.840,8.420,2.080,3.341,Furnace with continuous pilot,Natural Gas,good,8
+5195248,Regina,1975.000,190.500,One storey,1.650,5.790,0.820,4.984,Condensing furnace,Natural Gas,medium,7
+5195259,Regina,1991.000,314.700,Two storeys,3.040,8.650,0.540,2.238,Condensing furnace,Natural Gas,medium,10
+5195267,Regina,1977.000,191.500,One storey,2.260,6.370,0.780,4.113,Condensing furnace,Natural Gas,medium,7
+5195321,Regina,2003.000,246.300,One storey,1.970,3.370,0.220,1.423,Condensing furnace,Natural Gas,poor,0
+5195324,Regina,1958.000,171.200,One storey,2.770,5.320,1.240,7.197,Induced draft fan furnace,Natural Gas,poor,6
+5195577,Saskatoon,1960.000,201.100,One storey,1.800,5.690,2.200,2.001,Condensing furnace,Natural Gas,good,8
+5195759,Saskatoon,1984.000,235.300,Two storeys,3.040,3.960,0.690,2.219,Condensing furnace,Natural Gas,medium,10
+5198654,Moose Jaw,1942.000,212.000,Two storeys,1.810,5.850,0.280,7.781,Furnace with continuous pilot,Natural Gas,medium,4
+5198665,Regina,1920.000,217.500,One storey,1.690,8.570,0.000,7.406,Condensing furnace,Natural Gas,poor,6
+5198842,REGINA ,1975.000,176.700,One storey,1.910,4.860,0.540,2.762,Induced draft fan furnace,Natural Gas,medium,7
+5198843,LUMSDEN,1973.000,244.100,One storey,2.990,2.440,1.460,4.122,Condensing furnace,Natural Gas,poor,0
+5199277,Saskatoon,1921.000,133.200,One storey,2.680,4.250,1.840,5.771,Condensing furnace,Natural Gas,medium,7
+5199282,RM Aberdeen,1987.000,272.300,One storey,3.080,7.970,0.570,2.551,Condensing furnace,Natural Gas,medium,1
+5200015,RM OF NEWCOMBE,1979.000,188.400,One storey,2.840,3.560,3.160,2.949,Condensing furnace,Natural Gas,medium,1
+5200159,SASKATOON,1974.000,172.300,One storey,2.010,1.240,2.000,6.711,Condensing furnace,Natural Gas,poor,6
+5200572,RM Hanley,1951.000,233.000,One and a half,1.790,8.130,1.770,6.458,Induced draft fan furnace,Natural Gas,medium,7
+5200585,Saskatoon,1967.000,167.500,One storey,1.800,3.520,1.150,3.902,Condensing furnace,Natural Gas,medium,7
+5200594,Saskatoon,1964.000,298.300,One storey,2.160,7.490,0.640,3.812,Condensing furnace,Natural Gas,poor,0
+5200595,Saskatoon,2012.000,123.900,Two storeys,3.020,3.330,0.630,2.517,Condensing furnace,Natural Gas,medium,10
+5200596,Saskatoon,1965.000,104.900,One storey,1.790,4.440,1.740,5.220,Condensing furnace,Natural Gas,medium,7
+5200602,Battleford,1965.000,195.000,One storey,3.550,2.160,1.240,4.784,Condensing furnace,Natural Gas,poor,6
+5200606,Regina,1994.000,198.300,One storey,2.960,4.060,2.710,2.521,Induced draft fan furnace,Natural Gas,medium,1
+5200903,SASKATOON,1969.000,189.100,One storey,2.090,6.250,3.160,4.830,Condensing furnace,Natural Gas,good,8
+5201461,Saskatoon,1980.000,373.800,One storey,2.150,2.320,0.630,2.858,Condensing furnace,Natural Gas,poor,0
+5202126,MARTENSVILLE,2016.000,214.400,Two storeys,3.020,7.390,1.130,1.258,Condensing furnace,Natural Gas,good,11
+5202149,Saskatoon,1980.000,187.500,One storey,2.970,2.190,0.090,3.024,Condensing furnace,Natural Gas,poor,6
+5202152,Wakaw,1950.000,219.800,Two storeys,2.820,6.860,1.730,5.500,Induced draft fan furnace,Natural Gas,good,5
+5202154,Blucher,1899.000,216.200,Two storeys,2.900,3.420,1.270,7.595,Condensing furnace,Natural Gas,medium,4
+5202449,Saskatoon,2021.000,225.300,Two storeys,4.090,5.980,2.250,0.966,Condensing furnace,Natural Gas,good,11
+5202450,REGINA,1985.000,206.400,One storey,2.900,1.790,1.310,2.058,Condensing furnace,Natural Gas,poor,0
+5202453,Saskatoon,1976.000,155.400,One storey,2.150,8.990,0.000,3.507,Condensing furnace,Natural Gas,medium,7
+5202454,MARTENSVILLE,2000.000,166.900,One storey,2.920,5.120,1.960,2.393,Induced draft fan furnace,Natural Gas,good,2
+5202553,RM of South Qu'Appelle,1973.000,345.000,One storey,2.090,4.410,3.150,2.308,Condensing furnace,Natural Gas,medium,1
+5202851,Saskatoon,2006.000,205.200,One storey,2.890,2.000,1.530,1.523,Condensing furnace,Natural Gas,poor,0
+5203835,Warman,2008.000,208.900,One storey,2.960,2.410,0.330,1.131,Condensing furnace,Natural Gas,poor,0
+5203942,REGINA,1986.000,246.800,Two storeys,2.910,8.010,3.340,4.845,Condensing furnace,Natural Gas,medium,10
+5204507,Saskatoon,1965.000,189.600,One storey,2.010,4.970,0.380,3.430,Condensing furnace,Natural Gas,medium,7
+5204846,Prince Albert,1984.000,212.300,One storey,2.960,6.580,2.880,2.354,Furnace with continuous pilot,Natural Gas,good,2
+5204850,Saskatoon,1930.000,287.100,One and a half,2.450,6.600,0.840,4.242,Induced draft fan furnace,Natural Gas,good,5
+5204869,Martensville,2007.000,213.800,One storey,3.090,4.850,2.660,1.453,Condensing furnace,Natural Gas,good,2
+5204874,Martensville,2010.000,163.100,One storey,3.170,4.780,0.830,1.605,Condensing furnace,Natural Gas,good,2
+5205352,SASKATOON,1983.000,190.800,One storey,3.130,3.370,1.810,5.117,Furnace with continuous pilot,Natural Gas,medium,7
+5205571,SASKATOON,1992.000,269.100,Two storeys,3.440,8.390,3.570,2.465,Furnace with continuous pilot,Natural Gas,good,11
+5206287,Yorkton,1979.000,369.700,One storey,2.080,5.330,0.240,2.092,Condensing furnace,Natural Gas,poor,0
+5206293,MacNutt,1945.000,274.100,One and a half,3.230,6.990,1.850,5.579,Condensing furnace,Natural Gas,good,5
+5206339,Rocanville,1917.000,233.400,One and a half,1.770,5.450,1.700,5.020,Condensing furnace,Natural Gas,good,5
+5206665,Saskatoon,2008.000,195.000,Two storeys,3.160,4.770,2.030,1.628,Condensing furnace,Natural Gas,good,11
+5206672,Saskatoon,1965.000,248.200,Two storeys,1.830,2.520,0.410,2.498,Condensing furnace,Natural Gas,poor,9
+5206673,Saskatoon,1929.000,205.900,One and a half,1.720,7.950,0.070,5.072,Induced draft fan boiler,Natural Gas,medium,4
+5206676,Saskatoon,2014.000,323.200,Two storeys,4.020,3.030,0.130,1.083,Condensing furnace,Natural Gas,medium,10
+5207841,MARTENSVILLE,1996.000,219.600,One storey,2.950,0.300,0.360,1.921,Induced draft fan furnace,Natural Gas,poor,0
+5208576,Warman,2010.000,318.200,One storey,3.230,4.440,1.230,0.803,Electric furnace,Electricity,good,2
+5208577,Saskatoon,1997.000,226.500,One storey,2.820,3.490,1.830,1.572,Condensing furnace,Natural Gas,medium,1
+5208578,Prince Albert,1975.000,163.800,One storey,2.010,5.760,0.290,2.894,Condensing furnace,Natural Gas,medium,7
+5208579,Saskatoon,1974.000,208.800,One storey,1.990,6.430,0.620,2.643,Condensing furnace,Natural Gas,good,8
+5208617,SASKATOON,1989.000,174.400,Two storeys,2.070,4.150,1.580,4.567,Furnace with continuous pilot,Natural Gas,poor,9
+5208662,Hague,2009.000,174.000,Two storeys,3.020,4.850,1.330,2.404,Condensing furnace,Natural Gas,medium,10
+5209762,Asquith,2019.000,310.700,Two storeys,2.760,3.550,0.320,1.313,Condensing furnace,Natural Gas,medium,10
+5209991,RM of Star City,1979.000,292.600,One storey,3.180,3.520,0.090,2.987,Condensing furnace,Natural Gas,poor,0
+5210032,Moose Jaw,1920.000,98.100,One storey,1.950,2.320,1.790,9.467,Condensing furnace,Natural Gas,poor,6
+5210617,Saskatoon,1912.000,324.900,Two storeys,2.270,2.190,1.940,4.500,Condensing furnace,Natural Gas,good,5
+5210722,Regina,1971.000,199.500,One storey,3.350,7.360,1.520,4.392,Condensing furnace,Natural Gas,good,8
+5210846,Regina,1976.000,157.600,One storey,3.640,8.060,1.970,4.494,Induced draft fan furnace,Natural Gas,good,8
+5210896,Regina,1968.000,174.100,One storey,1.710,7.650,1.820,3.698,Condensing furnace,Natural Gas,good,8
+5210920,Regina,1959.000,175.400,One storey,1.660,3.660,0.850,3.954,Condensing furnace,Natural Gas,medium,7
+5210935,Regina,1947.000,127.400,One storey,1.800,5.310,1.530,7.204,Condensing furnace,Natural Gas,poor,6
+5210955,Regina,1950.000,191.700,One storey,1.770,6.070,3.530,5.305,Condensing furnace,Natural Gas,medium,7
+5211093,Saskatoon,1958.000,347.800,Two storeys,2.280,3.350,0.100,4.489,Condensing furnace,Natural Gas,poor,9
+5212034,SASKATOON,1968.000,224.700,One storey,1.810,3.030,1.660,2.302,Condensing furnace,Natural Gas,medium,7
+5212167,Nipawin,1977.000,299.100,One storey,2.030,0.710,0.230,2.833,Heater w/ spark ignition,Natural Gas,poor,0
+5212473,SASKATOON,1996.000,264.700,One storey,2.890,8.160,0.400,1.820,Induced draft fan furnace,Natural Gas,medium,1
+5212720,RM of Big River,2012.000,301.100,Two storeys,3.240,2.140,3.470,1.465,Electric furnace,Electricity,medium,10
+5212810,Regina,1999.000,193.900,One storey,3.150,3.830,3.890,3.989,Condensing furnace,Natural Gas,medium,1
+5213209,Prince Albert,1967.000,175.600,One storey,1.800,8.720,2.970,2.333,Condensing furnace,Natural Gas,good,8
+5213214,Regina,1976.000,265.900,Two storeys,2.070,8.010,2.570,4.896,Induced draft fan furnace,Natural Gas,poor,9
+5213228,Biggar,1923.000,160.900,One storey,1.380,4.860,1.170,5.216,Condensing furnace,Natural Gas,poor,6
+5214440,Lloydminster,1988.000,191.200,Two storeys,2.990,6.120,1.770,5.172,Induced draft fan furnace,Natural Gas,poor,9
+5214657,Borden,2009.000,348.600,Two storeys,3.200,7.980,0.400,2.084,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,medium,10
+5215530,SASKATOON,1969.000,184.200,One storey,1.950,6.460,2.000,4.779,Condensing furnace,Natural Gas,medium,7
+5215532,Yorkton,1949.000,123.000,One storey,1.800,0.490,1.990,6.567,Condensing furnace,Natural Gas,poor,6
+5216295,Saskatoon,1995.000,166.400,One storey,2.990,5.450,1.860,4.580,Condensing furnace,Natural Gas,good,8
+5217096,RM of Corman Park,2008.000,294.000,Two and a half,3.420,4.890,0.950,0.902,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,good,11
+5217119,Pilot Butte,1977.000,208.300,One storey,2.190,5.790,2.010,2.544,Induced draft fan furnace,Natural Gas,good,8
+5217140,Saskatoon,1975.000,304.500,Two storeys,2.160,5.400,0.570,3.577,Condensing furnace,Natural Gas,poor,9
+5217874,Saskatoon,2006.000,303.900,Two storeys,3.000,6.520,1.780,1.790,Condensing furnace,Natural Gas,good,11
+5218123,Imperial,1915.000,224.800,Two and a half,1.080,2.180,0.130,3.954,Condensing furnace,Natural Gas,poor,3
+5218128,Prince Albert,1984.000,211.800,One storey,3.000,4.700,2.290,3.392,Induced draft fan furnace,Natural Gas,medium,1
+5218129,Saskatoon,1965.000,169.400,One storey,1.800,5.880,2.160,4.997,Induced draft fan furnace,Natural Gas,medium,7
+5218132,Saskatoon,1945.000,190.600,One and a half,1.090,3.920,1.780,5.090,Condensing furnace,Natural Gas,medium,4
+5218135,Wakaw,2012.000,493.900,Two storeys,2.930,7.130,1.780,1.025,Condensing furnace,Natural Gas,good,11
+5218136,Saskatoon,2013.000,237.400,Two storeys,2.990,4.260,0.370,1.095,Condensing furnace,Natural Gas,medium,10
+5218345,Humboldt,1987.000,263.800,Two storeys,3.100,3.750,1.960,1.606,Condensing furnace,Natural Gas,good,11
+5218473,SASKATOON,1978.000,158.000,One storey,2.080,5.240,1.790,7.788,Induced draft fan furnace,Natural Gas,poor,6
+5218713,Humbolt,1975.000,144.400,One storey,2.170,7.730,0.000,2.910,Furnace with continuous pilot,Natural Gas,medium,7
+5220450,PEBBLE BAYE,1981.000,102.800,Two storeys,3.230,5.870,0.070,4.308,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,poor,9
+5220919,Veregin ,1920.000,243.000,One and a half,2.150,7.550,1.850,7.011,Furnace with continuous pilot,Natural Gas,good,5
+5220966,Regina,1932.000,194.600,One and a half,2.110,4.510,0.590,4.091,Condensing furnace,Natural Gas,good,5
+5220979,Regina,1985.000,238.700,One storey,2.980,2.050,3.240,2.610,Condensing furnace,Natural Gas,poor,0
+5220989,Melfort,1978.000,192.700,One storey,2.190,6.360,2.010,3.846,Condensing furnace,Natural Gas,good,8
+5221203,White City,2017.000,275.700,One storey,3.060,0.300,0.830,0.691,Condensing furnace,Natural Gas,poor,0
+5221245,Pilot Butte,2004.000,286.700,One storey,3.100,3.530,1.650,1.578,Condensing furnace,Natural Gas,medium,1
+5221248,Regina,1986.000,258.400,Two storeys,3.090,5.720,1.720,3.545,Induced draft fan furnace,Natural Gas,medium,10
+5221255,Moose Jaw,1994.000,277.100,Two storeys,3.020,3.900,1.840,1.937,Condensing furnace,Natural Gas,good,11
+5221264,Kenaston,1977.000,232.400,One storey,2.180,2.080,0.360,4.496,Induced draft fan furnace,Natural Gas,poor,0
+5221293,Saskatoon,1940.000,123.800,One storey,2.340,4.820,2.090,6.816,Condensing furnace,Natural Gas,medium,7
+5221300,Saskatoon,1946.000,297.500,One and a half,2.550,6.360,1.820,2.739,Condensing furnace,Natural Gas,good,5
+5222219,Regina,2022.000,445.600,One storey,3.940,2.090,2.040,0.713,Condensing heater,Natural Gas,medium,1
+5222369,Maple Creek,1972.000,179.500,One storey,2.060,3.860,0.970,3.557,Condensing furnace,Natural Gas,medium,7
+5223145,Fort Qu'Appelle,1910.000,314.000,Two and a half,1.250,4.620,2.140,6.561,Boiler  with continuous pilot,Natural Gas,medium,4
+5223152,Abernethy,1901.000,284.200,Two storeys,1.640,8.100,1.780,18.101,Furnace with continuous pilot,Natural Gas,poor,3
+5223260,Saskatoon,1921.000,159.900,One storey,2.010,6.350,1.660,4.698,Condensing furnace,Natural Gas,medium,7
+5224383,Saskatoon,1911.000,287.500,Two and a half,0.700,3.000,2.810,7.031,Condensing furnace,Natural Gas,poor,3
+5224403,Saskatoon,1912.000,137.800,One and a half,2.060,5.430,1.130,10.748,Induced draft fan furnace,Natural Gas,poor,3
+5224404,Saskatoon,1978.000,150.700,One storey,2.080,4.700,1.350,3.631,Induced draft fan furnace,Natural Gas,medium,7
+5224414,Saskatoon,1954.000,211.400,One storey,2.680,2.100,1.620,4.570,Condensing furnace,Natural Gas,poor,6
+5224418,Saskatoon,1973.000,250.100,One storey,2.280,0.530,0.540,2.731,Condensing furnace,Natural Gas,poor,0
+5224424,RM of Frenchman Butte,1978.000,271.000,One storey,2.990,6.250,2.380,3.763,Condensing furnace,Propane,medium,1
+5224431,Saskatoon,2014.000,239.100,Two storeys,3.020,3.820,1.830,0.866,Condensing furnace,Natural Gas,good,11
+5224438,St. Walburg,1985.000,299.100,One storey,2.970,9.130,3.640,2.141,Electric furnace,Electricity,good,2
+5226622,Saskatoon,2013.000,221.400,One and a half,3.180,8.410,3.020,1.202,Condensing heater,Natural Gas,good,2
+5226918,Regina,1992.000,272.600,Two storeys,2.980,3.610,0.310,2.855,Condensing furnace,Natural Gas,poor,9
+5227637,SASKATOON,1961.000,169.000,One storey,1.800,4.140,0.470,2.942,Condensing furnace,Natural Gas,medium,7
+5227652,SASKATOON,1990.000,187.000,One storey,2.970,9.870,0.380,3.289,Condensing furnace,Natural Gas,good,8
+5228358,Corman Park,2022.000,300.400,Two storeys,3.170,2.570,1.430,0.959,Condensing boiler,Natural Gas,good,11
+5228670,Saskatoon,1981.000,205.800,One storey,3.030,4.140,0.270,4.268,Condensing furnace,Natural Gas,medium,7
+5228717,Lloydminster,2000.000,203.300,One storey,2.820,7.350,0.660,3.145,Induced draft fan furnace,Natural Gas,medium,1
+5231303,Saskatoon,1961.000,141.900,One storey,1.800,2.100,0.420,3.396,Induced draft fan furnace,Natural Gas,poor,6
+5231305,RM of Caron,2017.000,319.300,One storey,2.980,2.310,1.750,0.524,Condensing furnace,Natural Gas,medium,1
+5231308,Saskatoon,1962.000,184.900,One storey,1.800,3.340,1.600,3.203,Condensing furnace,Natural Gas,medium,7
+5231317,Saskatoon,1980.000,180.000,Two storeys,2.950,3.410,1.980,2.472,Condensing furnace,Natural Gas,medium,10
+5231325,Regina,1961.000,194.400,One storey,1.800,5.280,0.610,6.539,Condensing furnace,Natural Gas,poor,6
+5231334,Melfort,1932.000,190.600,One and a half,2.350,2.190,0.000,7.097,Condensing furnace,Natural Gas,poor,3
+5231357,RM of Vanscoy,1930.000,223.700,One storey,2.150,4.120,0.050,7.134,Induced draft fan furnace,Propane,poor,6
+5234091,Regina,1988.000,219.800,Two storeys,3.120,3.540,3.310,3.623,Condensing furnace,Natural Gas,medium,10
+5234120,Regina,1967.000,194.300,One storey,1.700,5.830,0.820,4.007,Condensing furnace,Natural Gas,medium,7
+5234132,Regina,1966.000,175.400,One storey,1.970,5.050,1.970,10.655,Condensing furnace,Natural Gas,poor,6
+5234158,Regina,1973.000,174.600,One storey,2.060,2.070,1.010,5.455,Condensing furnace,Natural Gas,poor,6
+5234167,Regina,1958.000,109.300,One storey,1.790,4.150,0.490,7.702,Condensing furnace,Natural Gas,poor,6
+5234185,Saskatoon,1974.000,176.300,One storey,2.110,12.320,0.740,3.068,Condensing furnace,Natural Gas,good,8
+5235244,Saskatoon,1926.000,157.400,One and a half,1.230,3.870,2.000,5.817,Condensing furnace,Natural Gas,medium,4
+5235311,North Battleford,1952.000,187.800,One storey,1.870,7.210,0.380,8.550,Induced draft fan furnace,Natural Gas,poor,6
+5235339,Martensville,1925.000,230.500,One and a half,1.160,6.610,2.660,3.660,Condensing furnace,Natural Gas,good,5
+5236387,Wynyard,2019.000,178.400,One storey,4.020,3.850,1.520,1.192,Electric boiler,Electricity,good,2
+5236727,REGINA,1953.000,169.700,One storey,1.950,2.150,0.080,5.636,Condensing furnace,Natural Gas,poor,6
+5236732,REGINA,1968.000,168.000,One storey,3.270,3.690,1.110,3.086,Induced draft fan furnace,Natural Gas,good,8
+5237050,Glaslyn,1991.000,439.400,Two storeys,3.340,5.920,0.790,1.736,Electric furnace,Electricity,good,11
+5237053,Humboldt,1968.000,196.800,One storey,1.700,4.900,2.780,3.742,Condensing furnace,Natural Gas,medium,7
+5237060,Saskatoon,1930.000,115.200,One storey,1.650,5.900,1.580,5.181,Furnace with continuous pilot,Natural Gas,medium,7
+5237067,Battleford,1912.000,481.300,Three storeys,2.930,4.130,1.830,5.272,Induced draft fan boiler,Natural Gas,poor,9
+5237068,Saskatoon,2022.000,232.200,Two storeys,3.170,1.490,0.130,0.779,Condensing furnace,Natural Gas,poor,9
+5237071,Battleford,1974.000,269.800,One storey,1.630,8.030,2.750,3.619,Condensing furnace,Natural Gas,good,8
+5237079,Saskatoon,1980.000,209.400,One storey,2.970,2.180,1.620,3.054,Furnace with continuous pilot,Natural Gas,medium,7
+5237305,Langham,1987.000,211.600,One storey,3.070,6.310,0.130,1.183,Condensing furnace,Propane,medium,1
+5238064,Prince Albert,1958.000,168.200,One storey,1.800,4.960,2.360,3.465,Condensing furnace,Natural Gas,good,8
+5238065,Saskatoon,1923.000,184.100,Two storeys,1.850,6.020,0.690,5.409,Condensing furnace,Natural Gas,good,5
+5238066,Saskatoon,1984.000,215.200,One storey,2.950,2.700,0.130,3.332,Induced draft fan furnace,Natural Gas,poor,0
+5238069,Saskatoon,1980.000,368.800,Two storeys,3.150,8.710,1.270,5.370,Condensing furnace,Natural Gas,poor,9
+5238078,Prince Albert,1947.000,143.300,One and a half,1.770,3.580,0.860,4.403,Condensing furnace,Natural Gas,poor,6
+5238082,Saskatoon,1955.000,138.900,One storey,2.510,5.280,0.970,4.500,Condensing furnace,Natural Gas,medium,7
+5238086,Regina,1950.000,297.500,Two storeys,2.010,5.330,0.500,5.595,Condensing furnace,Natural Gas,good,5
+5238089,Regina,1950.000,379.600,Two storeys,2.070,4.610,1.100,6.899,Induced draft fan furnace,Natural Gas,poor,9
+5239344,Saskatoon,1933.000,114.400,One storey,2.180,5.690,0.920,6.083,Condensing heater,Natural Gas,poor,6
+5240227,Saskatoon,1975.000,134.400,One storey,2.040,6.610,0.180,4.415,Induced draft fan furnace,Natural Gas,poor,6
+5240763,Saskatoon,1920.000,85.900,One storey,1.750,5.290,0.280,11.895,Condensing furnace,Natural Gas,poor,6
+5240784,Moose Jaw,1969.000,276.100,One storey,1.910,3.470,0.350,5.733,Induced draft fan furnace,Natural Gas,poor,0
+5240966,Regina,1924.000,230.700,Two storeys,1.670,3.930,3.610,10.931,Condensing furnace,Natural Gas,poor,3
+5241139,RM of Goodlake,1800.000,18.600,One storey,3.140,7.370,1.970,1.911,Electric furnace,Electricity,good,5
+5241935,Saskatoon,1924.000,166.800,One storey,2.200,4.800,1.850,5.523,Induced draft fan furnace,Natural Gas,medium,7
+5242196,Sun Valley,1960.000,158.700,One storey,1.940,3.570,0.300,6.558,Condensing furnace,Natural Gas,poor,6
+5242259,Saskatoon,1979.000,175.700,One storey,3.060,4.860,1.950,5.540,Condensing furnace,Natural Gas,medium,7
+5242265,REGINA,1980.000,138.100,One storey,1.980,8.080,1.950,7.577,Condensing furnace,Natural Gas,poor,6
+5242286,Saskatoon,1971.000,136.900,One storey,2.120,9.740,4.350,4.101,Condensing furnace,Natural Gas,good,8
+5242303,REGINA,1911.000,314.100,Three storeys,2.460,2.440,3.920,8.880,Induced draft fan boiler,Natural Gas,medium,4
+5242353,swift Current,1958.000,204.200,One storey,1.870,8.880,1.450,3.452,Condensing furnace,Natural Gas,good,8
+5242359,Beechy,1977.000,134.500,One storey,0.960,6.570,0.000,5.085,Induced draft fan furnace,Natural Gas,poor,6
+5242454,North Battleford,1956.000,18.600,One storey,1.710,0.580,3.190,3.950,Condensing furnace,Natural Gas,poor,6
+5243197,Saskatoon,2006.000,161.700,One storey,2.990,1.600,1.630,1.290,Condensing furnace,Natural Gas,poor,0
+5243318,Saskatoon,2000.000,222.500,Two storeys,2.900,5.800,0.390,1.659,Induced draft fan furnace,Natural Gas,medium,10
+5243319,Saskatoon,1975.000,185.200,One storey,2.250,5.330,0.410,2.752,Condensing furnace,Natural Gas,medium,7
+5243324,Saskatoon,1926.000,197.500,One storey,1.930,5.180,1.680,4.445,Induced draft fan furnace,Natural Gas,medium,7
+5243402,RM of Ponass Lake,1989.000,293.100,One storey,4.790,5.130,0.400,1.674,Condensing furnace,Natural Gas,medium,1
+5243408,Regina,1982.000,280.200,Two storeys,2.960,7.500,0.000,3.926,Condensing furnace,Natural Gas,poor,9
+5243425,Regina,1999.000,187.800,Two storeys,3.090,3.710,0.490,1.825,Condensing furnace,Natural Gas,medium,10
+5244306,SASKATOON,1963.000,195.600,One storey,2.080,3.480,1.050,2.305,Condensing furnace,Natural Gas,medium,7
+5244442,Saskatoon,1910.000,194.900,One and a half,1.870,6.490,2.310,8.158,Condensing furnace,Natural Gas,medium,4
+5244487,Saskatoon,1960.000,193.500,One storey,1.800,3.410,0.400,3.348,Condensing furnace,Natural Gas,poor,6
+5244490,Prince Albert,1910.000,185.200,Two storeys,2.570,2.660,0.120,7.485,Induced draft fan furnace,Natural Gas,poor,3
+5244494,Saskatoon,1998.000,261.900,Two storeys,3.010,8.490,0.240,1.384,Condensing furnace,Natural Gas,good,11
+5244515,Martensville,2011.000,161.900,One storey,2.990,4.120,3.780,0.862,Condensing furnace,Natural Gas,good,2
+5244523,Regina,1983.000,230.800,One storey,2.950,4.930,0.270,2.235,Condensing furnace,Natural Gas,poor,0
+5244629,Regina,1953.000,210.700,One storey,2.450,3.230,2.620,6.769,Induced draft fan furnace,Natural Gas,poor,6
+5247014,Moose Jaw,1952.000,205.300,One storey,2.030,6.490,0.710,5.181,Furnace with spark ignition,Natural Gas,medium,7
+5247627,Humboldt,1983.000,253.500,Two storeys,3.110,5.690,2.620,2.787,Condensing furnace,Natural Gas,good,11
+5247708,B-Say-Tah,1987.000,208.800,Two storeys,3.010,9.840,3.040,1.948,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,good,11
+5247717,Meadow Lake,1942.000,268.900,One and a half,1.730,9.840,3.040,5.887,Induced draft fan furnace,Natural Gas,good,5
+5247724,MacNutt,2015.000,142.700,Two storeys,3.090,6.340,0.370,5.172,Condensing heater,Natural Gas,poor,9
+5248586,Saskatoon,2002.000,285.000,Two storeys,3.010,7.970,1.930,2.828,Condensing furnace,Natural Gas,good,11
+5248594,Saskatoon,2012.000,460.100,Two storeys,3.050,2.180,0.700,1.018,Condensing furnace,Natural Gas,medium,10
+5248718,Regina,2009.000,320.500,Two storeys,3.000,6.920,2.470,1.460,Condensing furnace,Natural Gas,good,11
+5248724,Saskatoon,1981.000,370.400,Two storeys,8.440,1.580,1.680,2.527,Condensing heater,Natural Gas,medium,10
+5248739,Regina,1992.000,321.400,One storey,2.960,3.860,1.840,1.554,Condensing furnace,Natural Gas,good,2
+5248830,Lloydminster,1956.000,141.300,One storey,1.850,2.610,1.900,5.258,Induced draft fan furnace,Natural Gas,poor,6
+5250595,Swift Current,1987.000,222.000,One storey,2.970,7.110,1.030,2.395,Condensing furnace,Natural Gas,good,2
+5250952,Saskatoon,1973.000,181.000,One storey,2.050,1.930,0.410,3.757,Induced draft fan furnace,Natural Gas,poor,6
+5250970,Manor,1965.000,171.500,One storey,1.870,4.250,2.770,2.632,Induced draft fan furnace,Natural Gas,good,8
+5250973,Regina,1979.000,199.100,Two and a half,2.080,9.070,2.190,3.156,Condensing furnace,Natural Gas,medium,10
+5250979,Dalmeny,1980.000,226.400,One storey,2.090,1.650,0.510,4.281,Induced draft fan furnace,Natural Gas,poor,6
+5250981,Regina,1947.000,276.200,One and a half,1.630,8.090,2.560,12.724,Condensing furnace,Natural Gas,poor,3
+5250990,North Battleford,1986.000,205.900,One storey,3.020,4.600,1.630,2.493,Furnace with continuous pilot,Natural Gas,medium,1
+5251307,Saskatoon,1914.000,176.500,One and a half,0.620,3.410,0.450,13.089,Condensing furnace,Natural Gas,poor,3
+5253313,Regina,1999.000,240.900,One storey,2.820,7.760,0.470,2.255,Furnace with spark ignition,Natural Gas,medium,1
+5254414,Fort Quappelle,1987.000,225.800,One storey,2.980,9.700,2.740,2.863,Condensing furnace,Natural Gas,good,2
+5254745,Weyburn,1959.000,169.600,One storey,1.910,5.080,1.820,10.222,Condensing furnace,Natural Gas,poor,6
+5254836,SASKATOON,1987.000,248.400,Two storeys,3.240,8.120,1.340,4.042,Condensing furnace,Natural Gas,medium,10
+5254895,Vanscoy,1930.000,105.000,One storey,1.660,3.310,1.660,19.557,Advanced airtight wood stove,Mixed Wood,poor,6
+5254899,Saskatoon,1975.000,153.100,One storey,2.060,4.150,1.850,2.580,Furnace with spark ignition,Natural Gas,good,8
+5255859,Perdue,1913.000,168.700,Two storeys,1.940,8.540,1.290,9.554,Condensing furnace,Natural Gas,medium,4
+5256426,SASKATOON,1997.000,221.300,Two storeys,2.870,1.480,0.620,2.075,Condensing furnace,Natural Gas,poor,9
+5256429,SOUTHEY,1962.000,191.200,Two storeys,1.830,2.790,0.930,5.095,Furnace with flame retention head,Oil,medium,4
+5256931,Prince Albert,1981.000,194.700,One storey,2.980,3.850,2.050,2.349,Furnace with continuous pilot,Natural Gas,good,8
+5256937,REGINA,1966.000,162.400,One storey,2.030,4.810,2.050,3.969,Condensing furnace,Natural Gas,medium,7
+5256946,SASKATOON,1978.000,310.600,Two storeys,2.980,4.500,2.870,3.818,Condensing furnace,Natural Gas,medium,10
+5257086,SASKATOON,1971.000,255.600,Two storeys,2.380,5.410,2.110,3.512,Condensing furnace,Natural Gas,medium,10
+5257089,Regina,1939.000,172.800,Two storeys,1.590,3.760,0.790,8.605,Condensing furnace,Natural Gas,poor,3
+5257092,SASKATOON,1977.000,285.200,Two storeys,2.810,5.220,0.000,1.645,Induced draft fan boiler,Natural Gas,medium,10
+5257096,SASKATOON,1984.000,156.200,One storey,2.910,1.890,1.060,4.201,Induced draft fan furnace,Natural Gas,poor,6
+5257102,SASKATOON,1969.000,232.100,One storey,2.090,6.450,3.800,3.569,Induced draft fan furnace,Natural Gas,good,8
+5257106,LAIRD,1960.000,129.000,Two storeys,1.950,3.970,0.890,8.802,Induced draft fan furnace,Natural Gas,medium,4
+5257184,Saskatoon,1960.000,170.000,One storey,1.860,0.220,1.490,3.376,Condensing furnace,Natural Gas,poor,6
+5257189,Martensville,2010.000,241.800,Two storeys,2.830,4.000,1.890,1.372,Condensing furnace,Natural Gas,good,11
+5257207,Swift Current,1976.000,283.100,One storey,2.230,3.410,1.820,2.020,Condensing furnace,Natural Gas,medium,1
+5257225,RM 345,1980.000,376.700,One storey,8.130,5.360,0.000,1.099,Electric furnace,Electricity,medium,1
+5257901,Kindersley,1955.000,215.400,One storey,3.050,7.010,0.580,8.309,Induced draft fan furnace,Natural Gas,poor,6
+5259440,Regina,1986.000,364.000,Two storeys,3.010,3.390,0.000,2.200,Condensing furnace,Natural Gas,poor,9
+5260144,Saskatoon,1954.000,149.400,One storey,2.680,0.960,0.110,7.300,Induced draft fan furnace,Natural Gas,poor,6
+5260257,Regina,1975.000,184.500,One storey,2.270,3.030,1.190,5.530,Furnace with continuous pilot,Natural Gas,poor,6
+5260289,Regina,1992.000,211.500,Two storeys,3.020,4.110,0.270,2.542,Condensing furnace,Natural Gas,medium,10
+5260292,Regina,1958.000,210.000,One storey,1.880,8.820,1.910,4.603,Induced draft fan furnace,Natural Gas,good,8
+5260379,RM of Abernathy,1996.000,204.200,One storey,3.040,0.300,1.990,2.303,Induced draft fan furnace,Propane,poor,0
+5260394,Broadview,1950.000,319.400,One and a half,2.830,4.890,1.540,5.731,Condensing furnace,Natural Gas,good,5
+5260471,RM of Eagle Creek,1911.000,248.600,One and a half,1.910,2.250,0.280,11.679,Conventional stove,Mixed Wood,poor,3
+5260481,Wynyard,1979.000,201.600,One storey,0.960,5.370,1.750,3.880,Furnace with continuous pilot,Natural Gas,poor,0
+5260549,Regina,1980.000,166.300,One storey,1.700,5.640,0.520,4.878,Induced draft fan furnace,Natural Gas,poor,6
+5260634,Regina,1953.000,190.400,One storey,2.610,4.140,0.340,5.008,Furnace with spark ignition,Natural Gas,poor,6
+5260635,LaRonge,1987.000,338.900,Two storeys,2.940,1.900,1.590,3.193,Condensing furnace,Natural Gas,poor,9
+5260637,Cabri,1986.000,262.600,One storey,3.000,2.050,1.650,6.740,Condensing furnace,Natural Gas,poor,0
+5260638,LaRonge,1977.000,216.200,Two storeys,2.680,4.940,1.940,1.917,Condensing furnace,Natural Gas,good,11
+5260643,Regina,1992.000,236.200,One storey,3.030,5.390,0.780,2.726,Condensing furnace,Natural Gas,medium,1
+5260653,Regina,1928.000,179.300,Two storeys,1.920,5.170,0.840,8.214,Induced draft fan boiler,Natural Gas,medium,4
+5260658,Moose Jaw,2015.000,248.600,One storey,2.990,9.060,0.080,1.016,Condensing furnace,Natural Gas,good,2
+5260676,Warman,2010.000,336.400,Two storeys,3.030,4.820,2.020,0.841,Condensing furnace,Natural Gas,good,11
+5260841,Saskatoon,2012.000,227.800,One storey,3.850,8.690,0.350,0.789,Condensing heater,Natural Gas,good,2
+5261244,UNITY,2001.000,273.500,Two storeys,3.220,5.420,1.730,1.897,Furnace with spark ignition,Natural Gas,good,11
+5263867,Saskatoon,1962.000,195.000,One storey,2.110,4.150,1.960,3.315,Furnace with continuous pilot,Natural Gas,good,8
+5263896,Kerrobert,1967.000,187.800,One storey,1.870,8.530,1.840,5.298,Induced draft fan furnace,Natural Gas,medium,7
+5263900,Saskatoon,1950.000,168.200,One storey,1.800,3.360,0.940,3.743,Condensing furnace,Natural Gas,medium,7
+5263922,Saskatoon,1946.000,189.000,One and a half,2.570,8.520,1.540,7.340,Furnace with continuous pilot,Natural Gas,medium,7
+5263925,RM of Viscount,1950.000,233.600,One storey,2.040,6.770,2.640,3.350,Condensing heater,Natural Gas,good,8
+5263931,Saskatoon,1953.000,140.700,One storey,1.870,3.610,0.470,5.000,Condensing furnace,Natural Gas,poor,6
+5263941,Saskatoon,1969.000,169.400,One storey,2.320,5.520,1.940,3.752,Condensing furnace,Natural Gas,good,8
+5266042,Moose Jaw,1957.000,226.400,Two storeys,1.990,7.510,3.970,7.035,Condensing furnace,Natural Gas,good,5
+5267093,Moose Jaw,1970.000,172.300,One and a half,2.070,8.060,1.020,4.407,Furnace with continuous pilot,Natural Gas,medium,7
+5267216,Saskatoon,2022.000,276.600,Two storeys,3.420,6.400,2.190,0.924,Condensing furnace,Natural Gas,good,11
+5267415,Saskatoon,2022.000,179.700,Two storeys,3.070,13.420,0.700,1.329,Condensing furnace,Natural Gas,good,11
+5267430,Saskatoon,1982.000,170.200,One storey,2.910,5.360,0.720,2.361,Condensing furnace,Natural Gas,good,8
+5267434,Rosthern,2018.000,159.600,Two storeys,5.950,3.490,1.500,0.852,Condensing boiler,Natural Gas,good,11
+5267442,Saskatoon,1957.000,214.400,One storey,3.910,8.030,1.440,2.169,Electric furnace,Electricity,good,8
+5269482,SASKATOON,1987.000,303.500,Two storeys,2.980,4.970,1.400,2.478,Condensing furnace,Natural Gas,medium,10
+5269544,RM of Humboldt,1998.000,409.600,Two storeys,3.090,6.960,1.980,1.690,Condensing furnace,Natural Gas,good,11
+5269548,Regina,1960.000,184.500,One storey,1.850,7.840,1.670,4.151,Furnace with spark ignition,Natural Gas,good,8
+5269550,Regina,1958.000,184.500,One storey,1.870,1.980,0.400,3.711,Condensing furnace,Natural Gas,poor,6
+5269552,Regina,1965.000,207.500,One storey,1.870,5.080,0.400,3.503,Condensing furnace,Natural Gas,medium,7
+5269921,SASKATOON,1954.000,170.400,One storey,1.950,3.610,0.340,5.009,Induced draft fan furnace,Natural Gas,poor,6
+5270351,Saskatoon,1955.000,190.700,One storey,2.090,2.090,1.080,3.750,Condensing furnace,Natural Gas,poor,6
+5270415,Saskatoon,1980.000,207.200,One storey,2.970,4.300,2.630,2.645,Condensing furnace,Natural Gas,good,8
+5270436,Saskatoon,1983.000,252.100,One storey,4.280,2.950,3.220,0.823,Condensing furnace,Natural Gas,good,2
+5271307,Saskatoon,1953.000,143.200,One storey,2.090,4.300,0.540,9.015,Condensing furnace,Natural Gas,poor,6
+5274241,Saskatoon,1980.000,191.500,Two storeys,3.020,2.110,3.280,4.939,Furnace with continuous pilot,Natural Gas,poor,9
+5275486,Saskatoon,1965.000,178.800,One storey,1.790,7.060,0.070,3.614,Condensing furnace,Natural Gas,medium,7
+5275511,Rockglen,1962.000,335.200,One storey,2.020,7.860,2.080,3.397,Condensing furnace,Natural Gas,medium,1
+5275547,Swift Current,1980.000,253.300,One storey,2.980,5.990,1.990,0.904,Condensing furnace,Natural Gas,good,2
+5275588,RM of Langenburg,1950.000,253.800,Two storeys,3.260,7.940,1.580,1.586,Electric boiler,Electricity,good,5
+5275635,Saskatoon,1953.000,312.100,Two storeys,2.250,6.000,1.790,5.121,Furnace with continuous pilot,Natural Gas,poor,9
+5275639,Saskatoon,2017.000,175.400,One storey,3.480,5.180,0.490,1.572,Condensing furnace,Natural Gas,medium,1
+5275944,R.M. of Pleasantdale,1998.000,180.200,One storey,2.970,5.090,3.260,2.314,Condensing furnace,Propane,good,2
+5276418,Saskatoon,1920.000,110.700,One storey,1.030,4.940,2.020,6.056,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,poor,6
+5277164,MOOSE JAW,1975.000,196.800,One storey,2.470,1.910,0.080,3.250,Condensing furnace,Natural Gas,poor,6
+5277368,Regina,1946.000,173.500,Two storeys,2.050,5.880,1.970,8.134,Induced draft fan furnace,Natural Gas,medium,4
+5278381,Martensville,2017.000,252.300,Two storeys,3.030,3.570,1.110,0.956,Condensing furnace,Natural Gas,good,11
+5278394,Saskatoon,1960.000,135.900,One storey,1.790,5.810,0.000,5.102,Furnace with continuous pilot,Natural Gas,poor,6
+5279790,Saskatoon,2009.000,194.300,Two storeys,2.960,5.000,0.560,1.688,Condensing furnace,Natural Gas,medium,10
+5279795,Saskatoon,1929.000,199.600,Two storeys,1.720,6.360,0.100,3.746,Condensing furnace,Natural Gas,good,5
+5279867,Saskatoon,1981.000,385.700,Two storeys,3.010,6.520,2.760,4.678,Condensing furnace,Natural Gas,medium,10
+5279934,Pilot Butte,1976.000,298.000,One storey,2.240,5.890,1.730,3.078,Furnace with continuous pilot,Natural Gas,medium,1
+5279954,Lemberg,1957.000,125.200,One and a half,1.890,7.340,0.980,4.216,Induced draft fan furnace,Natural Gas,medium,7
+5279969,RM of Edenwold,1982.000,187.500,One storey,2.720,7.320,1.800,11.139,Furnace,Oil,poor,0
+5279989,Baildon,1912.000,209.300,Two storeys,2.720,5.300,1.830,3.096,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,good,5
+5280194,Marquis,1930.000,185.100,One and a half,2.640,6.270,3.900,17.160,Condensing furnace,Natural Gas,poor,3
+5280319,RM of Kelvington,1983.000,189.800,Two storeys,3.710,6.850,2.950,4.695,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,medium,10
+5280339,Saskatoon,1981.000,329.100,Two storeys,3.010,5.420,2.810,3.418,Condensing furnace,Natural Gas,medium,10
+5280356,Vibank,1969.000,214.000,One storey,2.140,9.380,2.000,7.532,Furnace with continuous pilot,Natural Gas,medium,7
+5280365,Balgonie,1982.000,299.900,Two storeys,3.120,2.010,1.820,2.995,Condensing furnace,Natural Gas,poor,9
+5280368,Coronach,1978.000,310.700,One storey,3.550,3.300,0.240,1.841,Electric furnace,Electricity,poor,0
+5280370,Regina,1986.000,279.800,One storey,2.170,7.600,1.970,2.140,Condensing furnace,Natural Gas,good,2
+5281342,Saskatoon,1913.000,151.700,One and a half,1.440,7.610,3.510,13.268,Boiler  with spark ignition,Natural Gas,poor,3
+5281565,Big River,2000.000,175.600,One and a half,2.980,0.300,0.110,8.481,Furnace with spark ignition,Propane,poor,6
+5284112,Vonda,1983.000,332.500,Two storeys,2.930,8.460,2.310,1.976,Furnace with continuous pilot,Natural Gas,good,11
+5284120,Saskatoon,1930.000,156.800,One storey,1.800,8.230,3.410,6.053,Condensing furnace,Natural Gas,medium,7
+5284124,Prince Albert,1970.000,261.500,One storey,2.090,5.750,1.820,2.550,Induced draft fan furnace,Natural Gas,medium,1
+5284127,Elbow,2010.000,325.100,Two storeys,3.220,3.400,0.000,1.200,Condensing heater,Natural Gas,medium,10
+5284148,RM of Fertile Belt,2022.000,355.200,One storey,4.910,6.020,0.480,0.756,Condensing heater,Propane,good,2
+5284166,RM of Kingsley,2010.000,733.600,Two storeys,3.940,4.300,0.470,1.055,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,good,11
+5284171,Regina,2000.000,233.700,Two storeys,2.960,6.590,1.700,2.687,Condensing furnace,Natural Gas,good,11
+5284174,Regina,2013.000,255.900,One storey,2.940,4.950,2.050,2.623,Condensing boiler,Natural Gas,medium,1
+5289920,Manor,1974.000,153.100,One storey,2.200,3.930,0.540,4.037,Furnace with continuous pilot,Natural Gas,medium,7
+5289934,Estevan,1953.000,160.000,One storey,1.800,6.610,0.090,2.857,Condensing furnace,Natural Gas,medium,7
+5289955,Prince Albert,1952.000,122.500,One storey,1.730,7.960,1.820,6.023,Furnace with continuous pilot,Natural Gas,medium,7
+5289958,RM of Prince Albert,1972.000,142.300,One storey,1.870,4.150,1.820,5.807,Condensing furnace,Natural Gas,poor,6
+5289969,RM of Edenwold,2005.000,268.600,One storey,2.960,8.620,0.960,1.896,Condensing furnace,Natural Gas,good,2
+5290012,Ruddell,1906.000,191.600,One and a half,2.150,3.520,0.000,11.689,Condensing furnace,Propane,poor,3
+5290016,Speers,1905.000,249.300,One and a half,1.980,2.100,3.990,10.362,Condensing furnace,Natural Gas,poor,3
+5291628,Saskatoon,1962.000,182.000,One storey,1.980,7.860,2.260,3.604,Condensing furnace,Natural Gas,good,8
+5292776,Saskatoon,1980.000,200.600,Two storeys,2.060,8.570,2.080,3.372,Condensing furnace,Natural Gas,medium,10
+5293334,Melfort,1970.000,234.600,One storey,2.090,3.490,2.570,2.154,Condensing furnace,Natural Gas,good,8
+5293338,Regina,1961.000,212.400,One storey,2.010,4.140,1.040,3.985,Induced draft fan furnace,Natural Gas,medium,7
+5293346,Regina,1997.000,192.800,One storey,2.980,4.590,1.840,6.125,Condensing furnace,Natural Gas,poor,0
+5293352,Saskatoon,1982.000,316.300,Two storeys,4.070,8.310,2.330,2.972,Condensing furnace,Natural Gas,good,11
+5294075,Regina,1957.000,163.500,One storey,1.870,5.300,2.020,5.906,Condensing furnace,Natural Gas,medium,7
+5294090,Regina,1961.000,175.400,One storey,2.140,6.720,1.590,6.250,Condensing furnace,Natural Gas,medium,7
+5294095,Pilot Butte,1999.000,219.800,One storey,3.060,3.390,0.370,1.455,Induced draft fan furnace,Natural Gas,poor,0
+5294118,Saskatchewan Beach,1990.000,189.700,One storey,3.130,1.550,0.480,4.885,Induced draft fan furnace,Propane,poor,6
+5294124,Regina,1990.000,313.000,Two storeys,1.610,1.020,3.020,4.171,Induced draft fan furnace,Natural Gas,poor,9
+5294883,Craven,1997.000,463.200,Two storeys,3.760,5.820,2.150,0.774,Induced draft fan furnace,Natural Gas,good,11
+5295405,Regina,1999.000,267.000,One storey,2.940,5.190,0.330,1.866,Induced draft fan furnace,Natural Gas,medium,1
+5295409,Melville,2002.000,259.800,One storey,2.960,4.040,2.790,2.336,Condensing furnace,Natural Gas,medium,1
+5295426,Estevan,1970.000,161.300,One storey,2.160,4.910,2.310,2.425,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,good,8
+5297635,RM of Edenwold,1990.000,438.500,One storey,3.130,2.520,0.640,1.904,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,poor,0
+5297722,Saskatoon,2000.000,307.500,Two storeys,2.890,3.850,1.120,1.437,Condensing heater,Natural Gas,good,11
+5297732,Saskatoon,1928.000,150.900,One and a half,0.750,4.890,1.080,6.076,Condensing furnace,Natural Gas,poor,3
+5297738,Meacham,1910.000,230.500,One and a half,2.250,2.440,1.830,7.626,Condensing furnace,Natural Gas,medium,4
+5297742,RM 404,1982.000,244.600,One storey,4.820,5.410,3.740,3.093,Electric furnace,Electricity,good,2
+5297963,Meadow Lake RM 588,1994.000,266.300,One storey,3.140,8.900,0.410,2.028,Furnace with continuous pilot,Natural Gas,good,2
+5297970,RV of Turtle View,2019.000,173.000,One storey,2.970,0.220,2.470,1.819,Condensing boiler,Natural Gas,poor,0
+5298053,RM of Saltcoats,1978.000,280.600,One storey,3.090,8.710,0.350,1.870,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,good,2
+5298068,RM of Indian Head,1980.000,305.400,One storey,4.600,4.100,0.660,3.340,Condensing furnace,Natural Gas,poor,0
+5301197,Saskatoon,1968.000,233.200,One storey,2.350,6.770,0.850,2.748,Condensing furnace,Natural Gas,good,8
+5301214,Tisdale,1975.000,191.300,One storey,2.120,6.260,1.990,2.590,Induced draft fan furnace,Natural Gas,good,8
+5301227,RM of Big Arm,1997.000,198.600,One storey,3.000,3.470,1.820,1.658,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,medium,1
+5301260,Regina,1956.000,139.000,One storey,1.860,5.070,1.810,9.478,Induced draft fan furnace,Natural Gas,poor,6
+5301273,Regina,1985.000,202.600,One storey,2.020,3.730,1.470,3.260,Condensing furnace,Natural Gas,medium,7
+5301295,Regina,1976.000,164.700,One storey,2.220,8.170,2.260,4.581,Condensing furnace,Natural Gas,good,8
+5301315,Martensville,2017.000,222.300,Two storeys,3.170,2.410,3.070,1.032,Condensing furnace,Natural Gas,good,11
+5301333,Saskatoon,1984.000,156.500,One storey,2.870,5.270,1.840,3.833,Induced draft fan furnace,Natural Gas,good,8
+5301373,Watrous,1950.000,186.200,One storey,2.960,1.840,0.070,6.086,Condensing furnace,Natural Gas,poor,6
+5301377,Regina,1962.000,251.000,One storey,1.860,8.370,1.500,2.349,Condensing furnace,Natural Gas,good,2
+5301424,Melville,1926.000,181.200,Two storeys,1.880,7.440,2.020,9.462,Induced draft fan boiler,Natural Gas,medium,4
+5302114,SASKATOON,1976.000,178.300,One storey,2.080,3.410,0.410,3.524,Induced draft fan furnace,Natural Gas,poor,6
+5303272,Saskatoon,1987.000,341.400,Two storeys,4.480,6.560,2.260,1.152,Condensing furnace,Natural Gas,good,11
+5304394,BELLEVUE,1985.000,261.900,One storey,3.180,6.130,1.970,3.695,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,medium,1
+5304526,MOOSE JAW,1953.000,261.500,One storey,2.290,8.430,1.680,4.247,Furnace with continuous pilot,Natural Gas,good,8
+5304535,Saskatoon,1955.000,139.500,One storey,2.020,6.020,1.830,3.115,Induced draft fan furnace,Natural Gas,good,8
+5304537,Saskatoon,1972.000,193.100,One storey,2.020,6.740,2.900,2.557,Condensing furnace,Natural Gas,good,8
+5304557,REGINA,1990.000,236.700,One storey,2.820,7.160,1.390,1.747,Condensing furnace,Natural Gas,good,2
+5304564,REGINA,1980.000,341.100,One storey,3.010,3.360,2.320,1.766,Condensing furnace,Natural Gas,medium,1
+5304577,SASKATOON,1978.000,168.100,One storey,2.150,4.940,0.360,3.761,Furnace with continuous pilot,Natural Gas,medium,7
+5304581,REGINA,1993.000,159.200,One storey,2.860,7.920,1.150,4.043,Condensing furnace,Natural Gas,good,8
+5304586,SASKATOON,1953.000,196.800,One storey,1.830,5.710,2.990,4.194,Induced draft fan furnace,Natural Gas,good,8
+5304590,SASKATOON,1974.000,141.500,One storey,2.150,8.290,1.870,3.772,Induced draft fan furnace,Natural Gas,good,8
+5304964,Saskatoon,1979.000,183.900,Two storeys,2.100,1.820,3.130,6.354,Condensing furnace,Natural Gas,poor,9
+5304967,Saskatoon,2002.000,178.600,One storey,2.900,6.660,2.110,2.256,Induced draft fan furnace,Natural Gas,good,2
+5304977,Saskatoon,1927.000,180.100,One and a half,0.800,7.370,0.040,7.430,Induced draft fan furnace,Natural Gas,poor,3
+5304980,Saskatoon,1986.000,297.900,Two storeys,2.820,4.840,2.620,2.013,Condensing furnace,Natural Gas,good,11
+5304983,Saskatoon,1920.000,139.100,One and a half,1.700,7.590,1.820,11.618,Induced draft fan boiler,Natural Gas,poor,3
+5304986,Cabri,1967.000,211.200,One storey,1.800,4.980,1.420,4.114,Condensing furnace,Natural Gas,medium,7
+5304990,Moose Jaw,1975.000,150.800,One storey,1.970,8.080,0.040,1.871,Condensing furnace,Natural Gas,medium,7
+5305259,SASKATOON,1978.000,178.700,One storey,2.960,3.600,0.400,4.707,Condensing furnace,Natural Gas,poor,6
+5307019,Saskatoon,1921.000,164.600,One and a half,2.670,5.100,2.010,6.146,Condensing furnace,Natural Gas,good,5
+5307764,Regina,1959.000,178.300,One storey,2.150,6.530,2.010,5.163,Condensing furnace,Natural Gas,medium,7
+5308248,Lloydminster,1986.000,174.800,One storey,3.000,6.210,0.000,3.208,Furnace with continuous pilot,Natural Gas,medium,7
+5308423,Regina,1960.000,214.800,One storey,1.850,3.500,2.040,3.573,Furnace with continuous pilot,Natural Gas,medium,7
+5308455,Chaplin,1987.000,294.200,One storey,4.300,8.030,0.480,1.217,Condensing furnace,Natural Gas,good,2
+5308473,Regina,1952.000,110.900,One storey,1.720,8.640,0.260,8.527,Condensing furnace,Natural Gas,poor,6
+5308534,Grand Coulee,1993.000,299.600,One storey,2.950,4.150,0.220,2.563,Furnace with continuous pilot,Natural Gas,poor,0
+5308535,Regina,1965.000,282.900,Two storeys,2.160,3.000,5.870,6.967,Condensing furnace,Natural Gas,medium,4
+5308541,RM of Prince Albert,1979.000,391.800,One storey,3.690,3.670,0.090,2.021,Condensing furnace,Natural Gas,poor,0
+5309368,Duck Lake,1982.000,201.000,One storey,3.090,1.940,0.700,3.060,Condensing furnace,Propane,poor,6
+5310688,Saskatoon,1996.000,285.200,One storey,2.940,7.090,0.090,1.417,Condensing furnace,Natural Gas,medium,1
+5311368,Saskatoon,1983.000,183.700,Two storeys,2.900,2.760,1.910,4.372,Induced draft fan furnace,Natural Gas,poor,9
+5311720,Regina,2006.000,217.900,One storey,3.100,1.540,2.000,2.059,Condensing furnace,Natural Gas,poor,0
+5313415,Marshall,1994.000,485.000,Two storeys,2.980,8.470,0.340,2.548,Furnace with spark ignition,Natural Gas,medium,10
+5313504,Casa Rio,1970.000,286.500,Two storeys,2.390,10.130,0.000,2.826,Condensing furnace,Natural Gas,poor,9
+5316531,Humboldt,1985.000,213.600,One storey,2.930,5.590,1.160,2.442,Boiler  with continuous pilot,Natural Gas,medium,1
+5318368,Tisdale,1914.000,195.800,Two storeys,1.920,6.610,2.170,8.115,Condensing furnace,Natural Gas,medium,4
+5318419,RM of Tisdale,1948.000,165.200,One and a half,1.410,2.190,4.160,4.553,Condensing furnace,Natural Gas,poor,6
+5318425,Imperial,1920.000,195.500,One storey,2.340,0.300,0.560,6.493,Condensing furnace,Natural Gas,poor,6
+5318434,RM of Spiritwood,2012.000,71.900,One storey,3.070,2.130,0.520,9.922,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,poor,6
+5318447,Regina,1955.000,226.300,One storey,2.610,3.410,1.330,5.612,Condensing furnace,Natural Gas,poor,6
+5318462,Regina,1977.000,169.200,One storey,2.060,8.970,1.840,4.017,Induced draft fan furnace,Natural Gas,good,8
+5318473,Regina,1985.000,305.600,One storey,3.220,6.400,0.700,3.117,Condensing furnace,Natural Gas,medium,1
+5318477,Craik,1974.000,161.100,One storey,3.550,6.840,1.790,2.835,Condensing furnace,Natural Gas,good,8
+5318564,Regina,1914.000,179.300,One and a half,1.560,4.290,1.190,10.398,Condensing furnace,Natural Gas,poor,3
+5318601,Saskatoon,1959.000,177.200,One storey,1.710,7.570,2.040,2.507,Condensing furnace,Natural Gas,good,8
+5318640,Saskatoon,1931.000,132.300,One storey,1.910,6.890,1.930,4.570,Condensing furnace,Natural Gas,medium,7
+5318760,RM of South Qu'Appelle,1982.000,206.400,One storey,3.150,3.940,0.890,2.998,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,medium,7
+5318779,Regina,1928.000,346.200,Three storeys,0.990,1.640,0.210,6.044,Condensing heater,Natural Gas,poor,3
+5321384,Blumenthal,2012.000,196.800,One storey,3.120,4.870,3.110,1.071,Condensing furnace,Natural Gas,good,2
+5321674,SASKATOON,1982.000,252.400,One storey,2.820,8.620,2.030,7.416,Condensing furnace,Natural Gas,poor,0
+5322304,RM of Spiritwood,1992.000,263.700,One storey,2.270,3.140,0.000,2.523,Conventional boiler,Mixed Wood,poor,0
+5322309,Regina,1991.000,254.000,Two storeys,3.010,3.760,1.550,2.466,Condensing furnace,Natural Gas,medium,10
+5322317,Regina,2002.000,236.000,One storey,3.140,8.400,0.610,1.673,Condensing furnace,Natural Gas,good,2
+5322329,RM of Kelvington,1973.000,230.400,One storey,2.990,8.610,1.930,1.822,Condensing furnace,Natural Gas,good,2
+5322333,RM of Tisdale,1963.000,199.400,One storey,3.000,5.650,1.810,1.870,Induced draft fan furnace,Natural Gas,good,8
+5322387,Pense,1909.000,330.400,Three storeys,2.620,5.880,1.530,4.168,Condensing heater,Natural Gas,good,5
+5322419,Regina,1928.000,77.700,One storey,1.730,4.840,1.890,25.691,Condensing furnace,Natural Gas,poor,6
+5322440,Mankota,1961.000,234.700,One and a half,1.170,4.880,1.950,3.694,Furnace with continuous pilot,Natural Gas,medium,7
+5322465,Saskatoon,1967.000,169.100,One storey,1.710,5.580,1.890,3.529,Condensing furnace,Natural Gas,good,8
+5323707,Regina,1960.000,335.500,One storey,1.880,7.660,1.670,7.007,Condensing furnace,Natural Gas,poor,0
+5323726,Saskatoon,1920.000,233.100,Two and a half,1.460,6.030,1.850,10.600,Condensing furnace,Natural Gas,poor,3
+5324691,RM of Mount Hope,1984.000,263.000,One storey,2.980,6.650,2.450,4.094,Baseboard/Hydronic/Plenum(duct) htrs.,Electricity,medium,1
+5326962,Saskatoon,1988.000,225.500,Two storeys,2.880,8.400,1.230,2.874,Furnace with continuous pilot,Natural Gas,medium,10
+5327217,Saskatoon,1966.000,177.700,One storey,1.930,4.560,0.520,2.894,Condensing furnace,Natural Gas,medium,7
+5328077,Saskatoon,1989.000,197.900,One storey,3.930,2.350,0.300,1.858,Condensing furnace,Natural Gas,poor,0
+5329551,SASKATOON,2006.000,240.400,Two storeys,3.020,2.190,1.370,1.097,Condensing furnace,Natural Gas,medium,10
+5329845,SASKATOON,1919.000,136.500,Two storeys,1.000,4.640,0.330,10.464,Furnace with continuous pilot,Natural Gas,poor,3
