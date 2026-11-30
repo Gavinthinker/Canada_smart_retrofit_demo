@@ -179,8 +179,7 @@ const BILLS = [['electricity_kwh', 'Annual electricity (kWh)'], ['natural_gas_kw
 
 function renderCalibration(box, id, annual, area, charts, onChange) {
   box.innerHTML = `<h2>Calibrate with your annual bills</h2>
-    <p class="caption">Enter one full calendar year of consumption. Other fuels need the kWh-equivalent from your provider.
-      The bills stay in your browser; nothing is sent or stored.</p>
+    <p class="caption">Enter one full calendar year of consumption. Other fuels need the kWh-equivalent from your provider.</p>
     <div class="grid-halves">
       <form id="bills">
         <div class="row" style="flex-wrap:wrap;gap:.6rem">
