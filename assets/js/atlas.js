@@ -157,7 +157,7 @@ export async function renderAtlas(root) {
       ['Heating fuel', r.fuel], ['Heating system', r.heating_system], ['Linked donors', fmt(r.donor_count, 0)],
       ['Source record', r.evaluation_id]];
     box.innerHTML = `<div class="card accent"><h2>${esc(r.archetype_id)}</h2>
-      <p class="caption">${esc(r.method)} · ${esc(r.evidence)}</p>
+      <p class="caption">${esc(r.method)}</p>
       <div class="props">${props.map(([k, v]) => `<div class="prop"><div class="k">${k}</div><div class="v">${esc(v)}</div></div>`).join('')}</div></div>`;
   }
 
