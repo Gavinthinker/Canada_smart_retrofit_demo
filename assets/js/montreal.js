@@ -82,8 +82,20 @@ export async function renderMontreal(root, selectedId) {
     map.addLayer({ id: 'selected', type: 'line', source: 'houses', filter: ['==', ['get', 'building_id'], ''],
       paint: { 'line-color': '#0f766e', 'line-width': 4 } });
     map.on('click', 'houses', (e) => showHouse(e.features[0].properties.building_id));
-    map.on('mouseenter', 'houses', () => { map.getCanvas().style.cursor = 'pointer'; });
-    map.on('mouseleave', 'houses', () => { map.getCanvas().style.cursor = ''; });
+    // Hover tooltip, as on the platform's study map.
+    const tip = Object.assign(document.createElement('div'), { className: 'map-tooltip', hidden: true });
+    map.getContainer().append(tip);
+    map.on('mousemove', 'houses', (e) => {
+      map.getCanvas().style.cursor = 'pointer';
+      tip.textContent = e.features[0].properties.tooltip || e.features[0].properties.address;
+      tip.hidden = false;
+      const box = map.getContainer().getBoundingClientRect();
+      const left = e.point.x + 14 + tip.offsetWidth > box.width ? e.point.x - 14 - tip.offsetWidth : e.point.x + 14;
+      const top = Math.min(e.point.y + 14, box.height - tip.offsetHeight - 6);
+      tip.style.left = `${Math.max(6, left)}px`;
+      tip.style.top = `${Math.max(6, top)}px`;
+    });
+    map.on('mouseleave', 'houses', () => { map.getCanvas().style.cursor = ''; tip.hidden = true; });
     paint();
   });
 
