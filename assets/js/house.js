@@ -1,6 +1,6 @@
 // Building Analysis: find one of the study houses, view its precomputed prediction, calibrate it with annual bills
 // and screen retrofits.
-import { details, ensembles, esc, fmt, houses, year } from './data.js';
+import { details, download, ensembles, esc, fmt, houses, year } from './data.js';
 import { calibrateWeights, summarize } from './calibrate.js';
 import { MEASURES, project } from './retrofit.js';
 
@@ -121,55 +121,91 @@ async function renderOne(root, data, id) {
   return () => { map.remove(); charts.forEach((c) => c.destroy()); };
 }
 
+// Retrofit screening laid out as on the platform (homeowner/retrofit_ui.py).
 function renderRetrofit(box, p, initialEui, area, charts) {
   let calibratedEui = null;
-  box.innerHTML = `<h2>Retrofit screening</h2>
-    <label class="field" id="source-field" hidden style="max-width:22rem">Prediction used
+  const money = (v) => `CAD ${fmt(v, 0)}`;
+  box.innerHTML = `<h2>Compare retrofit scenarios</h2>
+    <label class="field" id="source-field" hidden style="max-width:22rem">Retrofit baseline
       <select id="source"><option value="initial">Initial prediction</option><option value="calibrated">Calibrated prediction</option></select></label>
-    <p class="caption">Fixed savings assumptions applied to the mean site-energy prediction (<span id="baseline-eui">${fmt(initialEui)}</span> kWh/m²/year × ${fmt(area, 0)} m²);
-      retrofit equipment and fuel switching are not simulated. Standalone savings: insulation 15%, windows 8%, heat pump 35%, lighting 5%;
-      the complete package assumes 58% to account for overlap.</p>
-    <div class="grid-halves">
+    <p><strong>${esc(p.address)}</strong> · <span id="baseline-eui"></span> kWh/m²/year · ${fmt(area, 1)} m² above grade</p>
+    <p class="caption">Scenario screening adapted from the retrofit demo. Fixed savings assumptions are applied to the mean
+      site-energy prediction; retrofit equipment and fuel switching are not simulated. Standalone savings: insulation 15%,
+      windows 8%, heat pump 35%, lighting 5%. The complete package assumes 58% to account for overlap.</p>
+    <div class="retrofit-layout">
       <div>
-        ${Object.entries(MEASURES).map(([k, m]) => `<div class="row" style="margin:.35rem 0">
-          <label style="flex:1"><input type="checkbox" data-measure="${k}"> ${m.label}</label>
-          <input type="number" data-cost="${k}" value="${m.cost}" min="0" step="100" style="width:8rem" aria-label="${m.short} cost (CAD)"> CAD</div>`).join('')}
-        <div class="row" style="margin-top:.6rem">
-          <label class="field">Energy price (CAD/kWh)<input type="number" id="price" value="0.09" min="0" step="0.01"></label>
-          <label class="field">Carbon (kg CO₂e/kWh)<input type="number" id="carbon" value="0.0012" min="0" step="0.0001"></label>
-          <label class="field">Discount rate (%)<input type="number" id="rate" value="3" min="0" max="10" step="0.5"></label>
-          <label class="field">Years<input type="number" id="years" value="25" min="1" max="100" step="1"></label>
-        </div>
+        <p><strong>Define retrofit measures</strong></p>
+        <label class="switch"><input type="checkbox" id="deep"><span></span> Deep retrofit (all measures)</label>
+        ${Object.entries(MEASURES).map(([k, m]) => `<div class="measure">
+          <label><input type="checkbox" data-measure="${k}"> ${m.label}</label>
+          <label class="field" data-cost-field="${k}" hidden>${m.short} installed cost (CAD)
+            <input type="number" data-cost="${k}" value="${m.cost}" min="0" step="500"></label></div>`).join('')}
+        <p style="margin-top:1rem"><strong>Economic assumptions</strong></p>
+        <label class="field">Discount rate (%) <strong id="rate-value">3.00</strong><input type="range" id="rate" value="3" min="0" max="10" step="0.01"></label>
+        <label class="field">Analysis period (years)<input type="number" id="years" value="25" min="1" max="100" step="1"></label>
+        <label class="field">Effective energy price (CAD/kWh)<input type="number" id="price" value="0.090" min="0" step="0.01"></label>
+        <label class="field">Effective carbon intensity (kg CO₂e/kWh)<input type="number" id="carbon" value="0.0012" min="0" step="0.0001"></label>
+        <p class="caption">Price, carbon intensity and costs start with the demo assumptions. Adjust them for your home and fuel mix.
+          Cash flows use constant annual savings, with no grants, price escalation, maintenance, replacements or residual value.</p>
       </div>
-      <div><div class="metrics" id="retrofit-metrics"></div><div class="chart-box"><canvas id="cashflow"></canvas></div></div>
-    </div>`;
-  const chart = new Chart(box.querySelector('#cashflow'), { type: 'line',
-    data: { labels: [], datasets: [{ label: 'Cumulative discounted cash flow (CAD)', data: [], borderColor: '#0f766e', fill: false, tension: .2 }] },
-    options: { maintainAspectRatio: false, scales: { x: { title: { display: true, text: 'Year' } } } } });
-  charts.push(chart);
+      <div><div id="eui-chart" class="plot"></div><div id="cash-chart" class="plot"></div></div>
+    </div>
+    <div class="metrics five" id="retrofit-metrics"></div>
+    <p class="caption" id="retrofit-summary"></p>
+    <button type="button" class="secondary" id="retrofit-download">Download retrofit scenario (JSON)</button>`;
+  const $ = (sel) => box.querySelector(sel);
+  const checks = [...box.querySelectorAll('[data-measure]')];
+  const layout = (title, yTitle, height, extra = {}) => ({ title: { text: title, x: 0, font: { size: 16 } }, height,
+    margin: { l: 60, r: 20, t: 50, b: 50 }, yaxis: { title: { text: yTitle }, gridcolor: '#e6eaf0', zerolinecolor: '#e6eaf0' },
+    xaxis: { gridcolor: '#e6eaf0' }, paper_bgcolor: 'white', plot_bgcolor: 'white', font: { family: 'inherit', color: '#31333f' }, ...extra });
+  const config = { displaylogo: false, responsive: true };
+  charts.push({ destroy: () => { Plotly.purge($('#eui-chart')); Plotly.purge($('#cash-chart')); } });
+  let latest = null;
+
   const update = () => {
-    const selected = [...box.querySelectorAll('[data-measure]:checked')].map((el) => el.dataset.measure);
-    const costs = Object.fromEntries([...box.querySelectorAll('[data-cost]')].map((el) => [el.dataset.cost, Number(el.value) || 0]));
-    const baselineEui = calibratedEui !== null && box.querySelector('#source').value === 'calibrated' ? calibratedEui : initialEui;
-    box.querySelector('#baseline-eui').textContent = fmt(baselineEui);
-    const years = Math.max(1, Math.min(100, Math.round(Number(box.querySelector('#years').value) || 25)));
-    const r = project(baselineEui, area, selected, { costs, years, energyPrice: Number(box.querySelector('#price').value) || 0,
-      carbonFactor: Number(box.querySelector('#carbon').value) || 0, discountRate: Math.min(10, Number(box.querySelector('#rate').value) || 0) / 100 });
-    box.querySelector('#retrofit-metrics').innerHTML = `
-      <div class="metric"><div class="label">Retrofit EUI</div><div class="value">${fmt(r.retrofitEui)}</div><div class="sub">kWh/m²/year (−${fmt(r.fraction * 100, 0)}%)</div></div>
-      <div class="metric"><div class="label">Annual savings</div><div class="value">${fmt(r.annualSavings, 0)}</div><div class="sub">CAD/year · ${fmt(r.savedCo2Kg, 0)} kg CO₂e</div></div>
-      <div class="metric"><div class="label">Investment</div><div class="value">${fmt(r.investment, 0)}</div><div class="sub">CAD</div></div>
-      <div class="metric"><div class="label">Net present value</div><div class="value">${fmt(r.npv, 0)}</div><div class="sub">CAD · payback ${r.payback ?? 'beyond period'}${r.payback ? ' years' : ''}</div></div>`;
-    chart.data.labels = r.cashFlow.map((_, i) => i);
-    chart.data.datasets[0].data = r.cashFlow;
-    chart.update();
+    const baselineEui = calibratedEui !== null && $('#source').value === 'calibrated' ? calibratedEui : initialEui;
+    $('#baseline-eui').textContent = fmt(baselineEui);
+    const selected = checks.filter((el) => el.checked).map((el) => el.dataset.measure);
+    checks.forEach((el) => { box.querySelector(`[data-cost-field="${el.dataset.measure}"]`).hidden = !el.checked; });
+    $('#deep').checked = selected.length === checks.length;
+    const costs = Object.fromEntries(selected.map((k) => [k, Number(box.querySelector(`[data-cost="${k}"]`).value) || 0]));
+    const rate = Number($('#rate').value);
+    $('#rate-value').textContent = rate.toFixed(2);
+    const years = Math.max(1, Math.min(100, Math.round(Number($('#years').value) || 25)));
+    const price = Number($('#price').value) || 0, carbon = Number($('#carbon').value) || 0;
+    const r = project(baselineEui, area, selected, { costs, years, energyPrice: price, carbonFactor: carbon, discountRate: rate / 100 });
+
+    const names = ['Baseline', ...selected.map((k) => MEASURES[k].short), 'Selected package'];
+    const values = [baselineEui, ...selected.map((k) => baselineEui * (1 - MEASURES[k].saving)), r.retrofitEui];
+    Plotly.react($('#eui-chart'), [{ type: 'bar', x: names, y: values, text: values.map((v) => v.toFixed(1)), textposition: 'auto',
+      marker: { color: ['#102a43', ...selected.map(() => '#91b6c4'), '#0f766e'] } }],
+      layout('Projected site EUI', 'kWh/m²/year', 350), config);
+    Plotly.react($('#cash-chart'), [{ type: 'scatter', mode: 'lines+markers', x: r.cashFlow.map((_, i) => i), y: r.cashFlow,
+      line: { color: '#0f766e' }, fill: 'tozeroy' }],
+      layout('Cumulative discounted cash flow', 'Net present value (CAD)', 320, {
+        xaxis: { title: { text: 'Year' }, gridcolor: '#e6eaf0' },
+        shapes: [{ type: 'line', xref: 'paper', x0: 0, x1: 1, y0: 0, y1: 0, line: { dash: 'dash', color: '#52677a' } }] }), config);
+
+    const payback = !selected.length ? 'N/A' : r.payback === null ? `>${years} years` : `${r.payback} years`;
+    $('#retrofit-metrics').innerHTML = [['Project NPV', money(r.npv)], ['Annual cost savings', `${money(r.annualSavings)}/year`],
+      ['Discounted payback', payback], ['Annual energy saved', `${fmt(r.savedKwh, 0)} kWh`], ['Annual carbon saved', `${fmt(r.savedCo2Kg, 1)} kg CO₂e`]]
+      .map(([label, value]) => `<div class="metric"><div class="label">${label}</div><div class="value">${value}</div></div>`).join('');
+    $('#retrofit-summary').textContent = `Estimated capital cost: ${money(r.investment)} · Site energy reduction: ${fmt(r.fraction * 100, 0)}%`;
+    latest = { source_kind: baselineEui === initialEui ? 'baseline' : 'calibration', house: { building_id: p.building_id, address: p.address },
+      method: 'Fixed-percentage scenario screening adapted from Demo_building_retrofit', measures: selected, costs_cad: costs,
+      energy_price_cad_kwh: price, carbon_factor_kg_kwh: carbon, discount_rate: rate / 100, baseline_eui: baselineEui, floor_area: area,
+      baseline_kwh: r.baselineKwh, retrofit_eui: r.retrofitEui, retrofit_kwh: r.retrofitKwh, saving_fraction: r.fraction,
+      saved_kwh: r.savedKwh, saved_co2_kg: r.savedCo2Kg, investment: r.investment, annual_savings: r.annualSavings, npv: r.npv,
+      cash_flow: r.cashFlow, discounted_payback: selected.length ? r.payback : null, years };
   };
-  box.querySelectorAll('input, select').forEach((el) => { el.oninput = update; el.onchange = update; });
+  $('#deep').onchange = () => { checks.forEach((el) => { el.checked = $('#deep').checked; }); update(); };
+  box.querySelectorAll('input, select').forEach((el) => { if (el.id !== 'deep') { el.oninput = update; el.onchange = update; } });
+  $('#retrofit-download').onclick = () => download(`retrofit_${p.building_id}.json`, JSON.stringify(latest, null, 2), 'application/json');
   update();
   return (eui) => {
     calibratedEui = eui;
-    box.querySelector('#source-field').hidden = eui === null;
-    box.querySelector('#source').value = eui === null ? 'initial' : 'calibrated';
+    $('#source-field').hidden = eui === null;
+    $('#source').value = eui === null ? 'initial' : 'calibrated';
     update();
   };
 }
