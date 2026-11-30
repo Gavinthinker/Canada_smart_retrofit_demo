@@ -9,7 +9,7 @@ performance of residential buildings, from a national archetype atlas down to in
 
 ## Main features
 
-- **National archetype atlas**: 138 single-detached archetypes across nine Canadian regions, with their representative houses and linked EnerGuide source records (downloadable).
+- **National archetype atlas**: 138 single-detached archetypes across nine Canadian regions and their representative houses.
 - **Montréal community study**: precomputed physical simulations of 851 houses, mapped in 3D by annual or monthly energy use intensity, with per-house uncertainty ranges and inferred envelope properties.
 - **Building analysis**: monthly energy profile, energy by fuel, inferred envelope and heating system, calibration with annual energy bills, and retrofit screening for any study house.
 

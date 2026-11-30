@@ -1,4 +1,4 @@
-// Data loading (cached), CSV parsing and formatting shared by the views.
+// Data loading (cached) and formatting shared by the views.
 const cache = new Map();
 
 export function load(path, kind = 'json') {
@@ -18,30 +18,6 @@ export const provinces = () => load('data/atlas/provinces.geojson');
 export const houses = () => load('data/montreal/houses.geojson');
 export const details = () => load('data/montreal/details.json');
 export const ensembles = () => load('data/montreal/ensembles.json');
-export const donorText = (region) => load(`data/atlas/donors/${region}.csv`, 'text');
-
-export function parseCSV(text) {
-  const rows = [];
-  let row = [], field = '', quoted = false;
-  for (let i = 0; i < text.length; i++) {
-    const c = text[i];
-    if (quoted) {
-      if (c === '"' && text[i + 1] === '"') { field += '"'; i++; }
-      else if (c === '"') quoted = false;
-      else field += c;
-    } else if (c === '"') quoted = true;
-    else if (c === ',') { row.push(field); field = ''; }
-    else if (c === '\n' || c === '\r') {
-      if (c === '\r' && text[i + 1] === '\n') i++;
-      row.push(field); field = '';
-      if (row.length > 1 || row[0] !== '') rows.push(row);
-      row = [];
-    } else field += c;
-  }
-  if (field !== '' || row.length) { row.push(field); rows.push(row); }
-  const [header, ...body] = rows;
-  return { header, rows: body.map((r) => Object.fromEntries(header.map((h, i) => [h, r[i]]))) };
-}
 
 export function fmt(value, digits = 1) {
   if (value === null || value === undefined || value === '' || Number.isNaN(Number(value))) return '—';

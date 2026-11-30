@@ -5,6 +5,8 @@
 - Building analysis: calibration of a house's model ensemble with annual energy bills, run in the browser;
   calibrated monthly profile and calibrated retrofit baseline.
 - Montréal study map: hover a house for the same details as on the platform (age, size, envelope, heating).
+- Canadian Archetypes: the list and download of linked EnerGuide donor records are removed (counts remain).
+- Building analysis: retrofit section laid out as on the platform (deep-retrofit switch, EUI and cash-flow charts, five results, JSON download).
 - Narrow screens: no sideways scrolling on the house page.
 
 ## 1.0.0 — 2026-11-30

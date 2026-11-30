@@ -6,8 +6,7 @@
   Click a province, or choose it in **Province or territory**, to filter the catalogue.
 - The **representative catalogue** lists every archetype with its construction year, floor area, storeys,
   insulation levels (RSI), airtightness (ACH50), heating fuel and system, and number of linked donors.
-- Click a row to see the representative house and its **linked EnerGuide donor records**: the real evaluated houses
-  that share its group. **Download** exports them as CSV.
+- Click a row to see the representative house and its properties.
 
 ## Montréal Study
 

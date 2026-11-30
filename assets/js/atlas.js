@@ -1,5 +1,5 @@
-// Canadian Archetypes: national map, regions, 138 representatives and their linked EnerGuide donors.
-import { donorText, download, esc, fmt, parseCSV, provinces, regions, representatives, year } from './data.js';
+// Canadian Archetypes: national map, regions and the 138 representative archetypes.
+import { download, esc, fmt, provinces, regions, representatives, year } from './data.js';
 
 const SHADES = ['#d7efe9', '#7ccfbf', '#2f9e8f', '#0f5f57'];
 const state = { region: 'All', fuel: 'All', shading: 'archetypes', selected: null };
@@ -38,7 +38,7 @@ export async function renderAtlas(root) {
     </div>
     <div class="card"><div class="row"><h2 style="margin:0">Representative catalogue</h2><span class="spacer"></span>
       <button class="secondary" id="download-reps">Download representatives (CSV)</button></div>
-      <p class="caption">Select a row to see the representative house and its linked EnerGuide donor records.</p>
+      <p class="caption">Select a row to see the representative house.</p>
       <div class="table-wrap" id="reps-table"></div></div>
     <div id="rep-detail"></div>`;
 
@@ -145,7 +145,7 @@ export async function renderAtlas(root) {
     panel.querySelector('#all-regions').onclick = () => setRegion('All');
   }
 
-  async function showRepresentative(id) {
+  function showRepresentative(id) {
     state.selected = id;
     root.querySelectorAll('#reps-table tr').forEach((tr) => tr.classList.toggle('selected', tr.dataset.id === id));
     const r = reps.find((x) => x.archetype_id === id);
@@ -158,20 +158,7 @@ export async function renderAtlas(root) {
       ['Source record', r.evaluation_id]];
     box.innerHTML = `<div class="card accent"><h2>${esc(r.archetype_id)}</h2>
       <p class="caption">${esc(r.method)} · ${esc(r.evidence)}</p>
-      <div class="props">${props.map(([k, v]) => `<div class="prop"><div class="k">${k}</div><div class="v">${esc(v)}</div></div>`).join('')}</div>
-      <h3 style="margin-top:1rem">Linked EnerGuide donor records</h3><div id="donors" class="loading">Loading donors…</div></div>`;
-    const { header, rows } = parseCSV(await donorText(r.region));
-    const linked = rows.filter((d) => Number(d.Cluster) === Number(r.group_id));
-    const shown = linked.slice(0, 200);
-    const target = box.querySelector('#donors');
-    target.className = '';
-    target.innerHTML = `<p class="caption">${linked.length.toLocaleString('en-CA')} donor records share this representative's group
-        (training records after quality checks)${linked.length > shown.length ? `; the first ${shown.length} are listed` : ''}.
-        <button class="secondary" id="dl-donors">Download all ${linked.length.toLocaleString('en-CA')} (CSV)</button></p>
-      <div class="table-wrap"><table><thead><tr>${header.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead>
-      <tbody>${shown.map((d) => `<tr>${header.map((h) => `<td>${esc(d[h])}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
-    target.querySelector('#dl-donors').onclick = () => download(`${r.archetype_id}_donors.csv`,
-      [header.join(','), ...linked.map((d) => header.map((h) => /[",\n]/.test(d[h]) ? `"${d[h].replace(/"/g, '""')}"` : d[h]).join(','))].join('\n'));
+      <div class="props">${props.map(([k, v]) => `<div class="prop"><div class="k">${k}</div><div class="v">${esc(v)}</div></div>`).join('')}</div></div>`;
   }
 
   root.querySelector('#region-select').onchange = (e) => setRegion(e.target.value);
