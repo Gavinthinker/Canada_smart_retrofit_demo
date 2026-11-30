@@ -25,6 +25,3 @@
 - **Retrofit screening** applies fixed savings assumptions to the predicted energy use. Adjust costs, energy price,
   carbon intensity, discount rate and period to compare packages.
 
-## Maps
-
-Every map has zoom buttons and a **full-screen** button in its top-right corner; press **Esc** to leave full screen.
