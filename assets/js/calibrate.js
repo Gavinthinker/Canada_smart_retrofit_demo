@@ -22,8 +22,8 @@ export function calibrateWeights(columns, members, bills, labels = {}) {
   const weights = raw.map((w) => w / total);
   const ess = 1 / weights.reduce((a, w) => a + w * w, 0);
   if (ess < MINIMUM_ESS) {
-    throw new Error(`Too few models agree with these bills (effective sample size ${ess.toFixed(1)}; at least ${MINIMUM_ESS} needed). `
-      + 'The full platform would re-simulate with your confirmed heating system and the bill-year weather.');
+    throw new Error('Too few of the simulated models agree with these bills. Review the bills; the full platform would '
+      + 're-simulate with your confirmed heating system and the bill-year weather.');
   }
   return { weights, ess };
 }

@@ -1,7 +1,7 @@
 // Building Analysis: find one of the study houses, view its precomputed prediction, calibrate it with annual bills
 // and screen retrofits.
 import { details, ensembles, esc, fmt, houses, year } from './data.js';
-import { calibrateWeights, SIGMA, summarize } from './calibrate.js';
+import { calibrateWeights, summarize } from './calibrate.js';
 import { MEASURES, project } from './retrofit.js';
 
 const FUEL_LABELS = { electricity_kwh: 'Electricity', natural_gas_kwh: 'Natural gas', fuel_oil_kwh: 'Fuel oil',
@@ -225,10 +225,10 @@ function renderCalibration(box, id, annual, area, charts, onChange) {
       if (!bills.electricity_kwh) throw new Error('Annual electricity consumption must be positive.');
       const { columns, houses: all } = await ensembles();
       const members = all[id].annual;
-      const { weights, ess } = calibrateWeights(columns, members, bills, Object.fromEntries(BILLS.map(([k, l]) => [k, l.split(' (')[0].replace('Annual ', '')])));
+      const { weights } = calibrateWeights(columns, members, bills, Object.fromEntries(BILLS.map(([k, l]) => [k, l.split(' (')[0].replace('Annual ', '')])));
       const after = Object.fromEntries(columns.map((c, i) => [c, summarize(members.map((m) => m[i]), weights)]));
       const monthly = Array.from({ length: 12 }, (_, month) => summarize(all[id].month_eui.map((m) => m[month]), weights).p50);
-      showResult(bills, after, ess, members.length);
+      showResult(bills, after);
       onChange({ eui: after.site_eui_kwh_m2.mean, monthly });
     } catch (error) {
       message.textContent = error.message;
@@ -236,15 +236,13 @@ function renderCalibration(box, id, annual, area, charts, onChange) {
     }
   };
 
-  function showResult(bills, after, ess, size) {
+  function showResult(bills, after) {
     const rows = Object.entries(FUEL_LABELS).filter(([k]) => annual[k] && (annual[k].mean > 0 || k in bills || k === 'site_energy_kwh'));
     const bias = (value, bill) => `${value >= bill ? '+' : ''}${fmt(100 * (value / bill - 1), 1)}%`;
     result.innerHTML = `
-      <div class="metrics" style="margin-top:1rem">
+      <div class="metrics" style="margin-top:1rem;grid-template-columns:minmax(0,22rem)">
         <div class="metric"><div class="label">Calibrated site EUI (mean)</div><div class="value">${fmt(after.site_eui_kwh_m2.mean)}</div>
           <div class="sub">initial ${fmt(annual.site_eui_kwh_m2.mean)} kWh/m²/year</div></div>
-        <div class="metric"><div class="label">Effective sample size</div><div class="value">${fmt(ess, 1)}</div>
-          <div class="sub">of ${size} models · bill uncertainty σ = ${SIGMA}</div></div>
       </div>
       <div class="table-wrap"><table><thead><tr><th>Energy (kWh/year)</th><th class="num">Before: mean</th><th class="num">Before: P10–P90</th>
         <th class="num">After: mean</th><th class="num">After: P10–P90</th><th class="num">Bill</th><th class="num">Before bias</th><th class="num">After bias</th></tr></thead>
