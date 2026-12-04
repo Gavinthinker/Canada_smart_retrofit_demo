@@ -3,7 +3,7 @@
 An interactive platform for exploring Canadian single-detached housing archetypes and the energy
 performance of residential buildings, from a national archetype atlas down to individual houses.
 
-**Live demonstration:** https://Gavinthinker.github.io/Canada_smart_retrofit/
+**Live demonstration:** https://Gavinthinker.github.io/Canada_smart_retrofit_demo/
 
 ![National archetype atlas](screenshots/national_atlas.png)
 
