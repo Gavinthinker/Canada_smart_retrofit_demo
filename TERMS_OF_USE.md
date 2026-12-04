@@ -1,9 +1,10 @@
 # Terms of use
 
+> publishing.** The wording below is a starting point, not legal advice. Replace the [bracketed] placeholders.
+
 1. **Purpose.** This website and its data are provided for research, teaching and demonstration.
-2. **Software.** © 2026 Wei Zhou. All rights reserved. The website code may be viewed and the website used for
-   research, teaching and demonstration; it may not be copied, modified or redistributed without written
-   permission. The underlying computational framework is not part of this repository.
+2. **Software.** The website code in this repository may be used under [licence to be chosen, e.g. "all rights
+   reserved" or an open licence]. The underlying computational framework is not part of this repository.
 3. **Data.** Datasets in `data/` derive from third-party sources listed in [docs/data_sources.md](docs/data_sources.md)
    and remain subject to their original licences. Building-level results are model predictions, not measurements,
    and must not be used to make decisions about specific properties.

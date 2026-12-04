@@ -6,8 +6,8 @@ authors:
   - family-names: "Zhou"
     given-names: "Wei"
     affiliation: "Building, Civil and Environmental Engineering, Concordia University"
-repository-code: "https://github.com/Gavinthinker/City_house_retrofit"
-url: "https://gavinthinker.github.io/City_house_retrofit/"
+repository-code: "https://github.com/UMBE-LAB/City_house_retrofit"
+url: "https://umbe-lab.github.io/City_house_retrofit/"
 version: "1.1.0"
 keywords:
   - urban building energy modelling
